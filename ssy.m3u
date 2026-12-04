@@ -1,4 +1,450 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="凤凰中文" group-title="50.7香港频特",凤凰中文
+http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="50.7香港频特",凤凰资讯
+http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
+#EXTINF:-1 tvg-name="凤凰香港" group-title="50.7香港频特",凤凰香港
+http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="无线新闻" group-title="50.7香港频特",无线新闻
+http://50.7.233.114:8278/inews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="翡翠台" group-title="50.7香港频特",翡翠台
+http://50.7.233.114:8278/jade_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="翡翠台" group-title="50.7香港频特",翡翠台
+http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+#EXTINF:-1 tvg-name="翡翠台" group-title="50.7香港频特",翡翠台
+http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+#EXTINF:-1 tvg-name="明珠台" group-title="50.7香港频特",明珠台
+http://50.7.233.114:8278/pearl_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="TVB Plus" group-title="50.7香港频特",TVB Plus
+http://50.7.233.114:8278/j2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="无线华丽粤" group-title="50.7香港频特",无线华丽粤
+http://50.7.233.114:8278/Wlt/playlist.m3u8
+#EXTINF:-1 tvg-name="无线华丽国" group-title="50.7香港频特",无线华丽国
+http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+#EXTINF:-1 tvg-name="无线娱乐新闻" group-title="50.7香港频特",无线娱乐新闻
+http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+#EXTINF:-1 tvg-name="千禧经典" group-title="50.7香港频特",千禧经典
+http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+#EXTINF:-1 tvg-name="TVB 星河 Xing He" group-title="50.7香港频特",TVB 星河 Xing He
+http://50.7.233.114:8278/Xinhe/playlist.m3u8
+#EXTINF:-1 tvg-name="HOY 78" group-title="50.7香港频特",HOY 78
+http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="VIUTV" group-title="50.7香港频特",VIUTV
+http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="VIUTV 6" group-title="50.7香港频特",VIUTV 6
+http://50.7.233.114:8278/viusix_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="RTHK-31" group-title="50.7香港频特",RTHK-31
+http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="RTHK-32" group-title="50.7香港频特",RTHK-32
+http://50.7.233.114:8278/rhk32_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="天映频道粤" group-title="50.7香港频特",天映频道粤
+http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="天映频道国" group-title="50.7香港频特",天映频道国
+http://50.7.233.114:8278/Celestial/playlist.m3u8
+#EXTINF:-1 tvg-name="天映频道" group-title="50.7香港频特",天映频道
+http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+#EXTINF:-1 tvg-name="天映经典" group-title="50.7香港频特",天映经典
+http://50.7.233.114:8278/Celestial2/playlist.m3u8
+#EXTINF:-1 tvg-name="美亚电影" group-title="50.7香港频特",美亚电影
+http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="新加CHANNEL U" group-title="50.7香港频特",新加CHANNEL U
+http://50.7.233.114:8278/ChannelU/playlist.m3u8
+#EXTINF:-1 tvg-name="新加CHANNEL 5" group-title="50.7香港频特",新加CHANNEL 5
+http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+#EXTINF:-1 tvg-name="新加CHANNEL 8" group-title="50.7香港频特",新加CHANNEL 8
+http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+#EXTINF:-1 tvg-name="八度空间" group-title="50.7香港频特",八度空间
+http://50.7.233.114:8278/TV8/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro iQiyi 爱奇艺" group-title="50.7香港频特",Astro iQiyi 爱奇艺
+http://50.7.233.114:8278/Qiyi/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro QJ" group-title="50.7香港频特",Astro QJ
+http://50.7.233.114:8278/Quanjia/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro AOD" group-title="50.7香港频特",Astro AOD
+http://50.7.233.114:8278/Aodhd/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro AEC" group-title="50.7香港频特",Astro AEC
+http://50.7.233.114:8278/AEC/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro 欢喜" group-title="50.7香港频特",Astro 欢喜
+http://50.7.233.114:8278/Huahee/playlist.m3u8
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="50.7台湾频特",寰宇新闻
+http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="50.7台湾频特",中天新闻
+http://50.7.233.114:8278/ctinews/playlist.m3u8
+#EXTINF:-1 tvg-name="中天娱乐" group-title="50.7台湾频特",中天娱乐
+http://50.7.233.114:8278/ctient/playlist.m3u8
+#EXTINF:-1 tvg-name="中天综合" group-title="50.7台湾频特",中天综合
+http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS" group-title="50.7台湾频特",TVBS
+http://50.7.233.114:8278/tvbs/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS Asia" group-title="50.7台湾频特",TVBS Asia
+http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="50.7台湾频特",TVBS新闻
+http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" group-title="50.7台湾频特",TVBS欢乐
+http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="东森新闻" group-title="50.7台湾频特",东森新闻
+http://50.7.233.114:8278/ettvnews/playlist.m3u8
+#EXTINF:-1 tvg-name="东森财经" group-title="50.7台湾频特",东森财经
+http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="东森综合" group-title="50.7台湾频特",东森综合
+http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="东森戏剧" group-title="50.7台湾频特",东森戏剧
+http://50.7.233.114:8278/ettvdrama/playlist.m3u8
+#EXTINF:-1 tvg-name="东森洋片" group-title="50.7台湾频特",东森洋片
+http://50.7.233.114:8278/ettvwestern/playlist.m3u8
+#EXTINF:-1 tvg-name="东森电影" group-title="50.7台湾频特",东森电影
+http://50.7.233.114:8278/ettvmovie/playlist.m3u8
+#EXTINF:-1 tvg-name="东森幼幼" group-title="50.7台湾频特",东森幼幼
+http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="东森超视" group-title="50.7台湾频特",东森超视
+http://50.7.233.114:8278/ettvsuper/playlist.m3u8
+#EXTINF:-1 tvg-name="中视新闻" group-title="50.7台湾频特",中视新闻
+http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="中视" group-title="50.7台湾频特",中视
+http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="中视经典" group-title="50.7台湾频特",中视经典
+http://50.7.233.114:8278/zhongshi_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="民视" group-title="50.7台湾频特",民视
+http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="民视新闻" group-title="50.7台湾频特",民视新闻
+http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="民视第一" group-title="50.7台湾频特",民视第一
+http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="民视台湾" group-title="50.7台湾频特",民视台湾
+http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="华视" group-title="50.7台湾频特",华视
+http://50.7.233.114:8278/ctshd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="台视综合" group-title="50.7台湾频特",台视综合
+http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="台视" group-title="50.7台湾频特",台视
+http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="台视新闻" group-title="50.7台湾频特",台视新闻
+http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="公视台语" group-title="50.7台湾频特",公视台语
+http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="三立新闻" group-title="50.7台湾频特",三立新闻
+http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="三立台湾台" group-title="50.7台湾频特",三立台湾台
+http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="三立戏剧" group-title="50.7台湾频特",三立戏剧
+http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="三立综合" group-title="50.7台湾频特",三立综合
+http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="三立都会" group-title="50.7台湾频特",三立都会
+http://50.7.233.114:8278/sanlidouhui/playlist.m3u8
+#EXTINF:-1 tvg-name="非凡新闻" group-title="50.7台湾频特",非凡新闻
+http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="年代新闻" group-title="50.7台湾频特",年代新闻
+http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="八大第一" group-title="50.7台湾频特",八大第一
+http://50.7.233.114:8278/badafirst/playlist.m3u8
+#EXTINF:-1 tvg-name="八大综合" group-title="50.7台湾频特",八大综合
+http://50.7.233.114:8278/badazhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="八大戏剧" group-title="50.7台湾频特",八大戏剧
+http://50.7.233.114:8278/badadrama/playlist.m3u8
+#EXTINF:-1 tvg-name="八大娱乐" group-title="50.7台湾频特",八大娱乐
+http://50.7.233.114:8278/badaentertain/playlist.m3u8
+#EXTINF:-1 tvg-name="华艺综合" group-title="50.7台湾频特",华艺综合
+http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="信吉" group-title="50.7台湾频特",信吉
+http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="大爱1台" group-title="50.7台湾频特",大爱1台
+http://50.7.233.114:8278/daai_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="大爱2台" group-title="50.7台湾频特",大爱2台
+http://50.7.233.114:8278/daai2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="好消息2" group-title="50.7台湾频特",好消息2
+http://50.7.233.114:8278/good2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="阿里郎综合" group-title="50.7台湾频特",阿里郎综合
+http://50.7.233.114:8278/arirang_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="AXN电影" group-title="50.7台湾频特",AXN电影
+http://50.7.233.114:8278/axn_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="50.7台湾频特",Cinemax
+http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="HBo高清" group-title="50.7台湾频特",HBo高清
+http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="HBo家庭" group-title="50.7台湾频特",HBo家庭
+http://50.7.233.114:8278/fyi_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="好莱电影" group-title="50.7台湾频特",好莱电影
+http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="龙祥电影" group-title="50.7台湾频特",龙祥电影
+http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="龙华经典" group-title="50.7台湾频特",龙华经典
+http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="龙华戏剧" group-title="50.7台湾频特",龙华戏剧
+http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="龙华电影" group-title="50.7台湾频特",龙华电影
+http://50.7.233.114:8278/xingwei_movie/playlist.m3u8
+#EXTINF:-1 tvg-name="龙华偶像" group-title="50.7台湾频特",龙华偶像
+http://50.7.233.114:8278/lunghuaidol_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="龙华洋片" group-title="50.7台湾频特",龙华洋片
+http://50.7.233.114:8278/lunghuawestern_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来电影" group-title="50.7台湾频特",纬来电影
+http://50.7.233.114:8278/videolandmovie/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来日本" group-title="50.7台湾频特",纬来日本
+http://50.7.233.114:8278/videolandjapan/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来体育" group-title="50.7台湾频特",纬来体育
+http://50.7.233.114:8278/videolandsport/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来综合" group-title="50.7台湾频特",纬来综合
+http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来育乐" group-title="50.7台湾频特",纬来育乐
+http://50.7.233.114:8278/videolandyule/playlist.m3u8
+#EXTINF:-1 tvg-name="纬来精彩" group-title="50.7台湾频特",纬来精彩
+http://50.7.233.114:8278/videolandspecial_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="靖天国际" group-title="50.7台湾频特",靖天国际
+http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="靖天卡通" group-title="50.7台湾频特",靖天卡通
+http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA影剧" group-title="50.7台湾频特",ELTA影剧
+http://50.7.233.114:8278/eltayingju_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA综合" group-title="50.7台湾频特",ELTA综合
+http://50.7.233.114:8278/eltazonghe_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA体育1" group-title="50.7台湾频特",ELTA体育1
+http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA体育2" group-title="50.7台湾频特",ELTA体育2
+http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA体育3" group-title="50.7台湾频特",ELTA体育3
+http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ELTA体育4" group-title="50.7台湾频特",ELTA体育4
+http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="DAZN 1" group-title="50.7台湾频特",DAZN 1
+http://50.7.233.114:8278/golfchannel_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯无限" group-title="50.7台湾频特",博斯无限
+http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯网球" group-title="50.7台湾频特",博斯网球
+http://50.7.233.114:8278/bositennis_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯运动1" group-title="50.7台湾频特",博斯运动1
+http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯运动2" group-title="50.7台湾频特",博斯运动2
+http://50.7.233.114:8278/bosisport2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯高球1" group-title="50.7台湾频特",博斯高球1
+http://50.7.233.114:8278/bosigolf1_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯高球2" group-title="50.7台湾频特",博斯高球2
+http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="探索亚洲" group-title="50.7台湾频特",探索亚洲
+http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="国家地理" group-title="50.7台湾频特",国家地理
+http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="野生动物" group-title="50.7台湾频特",野生动物
+http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="动物星球" group-title="50.7台湾频特",动物星球
+http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="美食星球" group-title="50.7台湾频特",美食星球
+http://50.7.233.114:8278/foodplanet_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="亚洲美食" group-title="50.7台湾频特",亚洲美食
+http://50.7.233.114:8278/afc_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="亚洲旅游" group-title="50.7台湾频特",亚洲旅游
+http://50.7.233.114:8278/asiatravel_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="亚洲TLC" group-title="50.7台湾频特",亚洲TLC
+http://50.7.233.114:8278/tlc_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="EYETV 旅游" group-title="50.7台湾频特",EYETV 旅游
+http://50.7.233.114:8278/eyetvtravel_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="EYETV 戏剧" group-title="50.7台湾频特",EYETV 戏剧
+http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="MTV" group-title="50.7台湾频特",MTV
+http://50.7.233.114:8278/mtvhd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery" group-title="50.7台湾频特",Discovery
+http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC News" group-title="50.7新闻频特",ABC News
+http://50.7.233.114:8278/abcnews_glo/playlist.m3u8
+#EXTINF:-1 tvg-name="Al-Jazeera" group-title="50.7新闻频特",Al-Jazeera
+http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC World News" group-title="50.7新闻频特",BBC World News
+http://50.7.233.114:8278/bbcnews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC World News" group-title="50.7新闻频特",BBC World News
+http://50.7.233.114:8278/Bbcnews/playlist.m3u8
+#EXTINF:-1 tvg-name="Bloomberg News" group-title="50.7新闻频特",Bloomberg News
+http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS HD" group-title="50.7新闻频特",CBS HD
+http://50.7.233.114:8278/cbshd_glo/playlist.m3u8
+#EXTINF:-1 tvg-name="CBSN HD" group-title="50.7新闻频特",CBSN HD
+http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
+#EXTINF:-1 tvg-name="CNA" group-title="50.7新闻频特",CNA
+http://50.7.233.114:8278/cna/playlist.m3u8
+#EXTINF:-1 tvg-name="CNBC" group-title="50.7新闻频特",CNBC
+http://50.7.233.114:8278/cnbc_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="CNN International" group-title="50.7新闻频特",CNN International
+http://50.7.233.114:8278/Cnn/playlist.m3u8
+#EXTINF:-1 tvg-name="CNN backup" group-title="50.7新闻频特",CNN backup
+http://50.7.233.114:8278/cnn_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="DW (Deutsch)" group-title="50.7新闻频特",DW (Deutsch)
+http://50.7.233.114:8278/dw_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Fox News" group-title="50.7新闻频特",Fox News
+http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24" group-title="50.7新闻频特",France 24
+http://50.7.233.114:8278/france24_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="NHK World" group-title="50.7新闻频特",NHK World
+http://50.7.233.114:8278/nhkworld_japan/playlist.m3u8
+#EXTINF:-1 tvg-name="Skynews" group-title="50.7新闻频特",Skynews
+http://50.7.233.114:8278/skynews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育1台" group-title="50.7体育频特",爱尔达体育1台
+http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育2台" group-title="50.7体育频特",爱尔达体育2台
+http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育3台" group-title="50.7体育频特",爱尔达体育3台
+http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育4台" group-title="50.7体育频特",爱尔达体育4台
+http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Arena" group-title="50.7体育频特",Astro Arena
+http://50.7.233.114:8278/Arena/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Arena 2" group-title="50.7体育频特",Astro Arena 2
+http://50.7.233.114:8278/Arena2/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Arena Bola 1" group-title="50.7体育频特",Astro Arena Bola 1
+http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Arena Bola 2" group-title="50.7体育频特",Astro Arena Bola 2
+http://50.7.233.114:8278/Bolaarena2/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Bein sports 1" group-title="50.7体育频特",Astro Bein sports 1
+http://50.7.233.114:8278/Astrobein1/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Bein sports 2" group-title="50.7体育频特",Astro Bein sports 2
+http://50.7.233.114:8278/Astrobein2/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Bein sports 3" group-title="50.7体育频特",Astro Bein sports 3
+http://50.7.233.114:8278/Astrobein3/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Badminton 1" group-title="50.7体育频特",Astro Badminton 1
+http://50.7.233.114:8278/go_badminton1/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Badminton 2" group-title="50.7体育频特",Astro Badminton 2
+http://50.7.233.114:8278/go_badminton2/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Cricket" group-title="50.7体育频特",Astro Cricket
+http://50.7.233.114:8278/Acricket/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro EPL 1 backup" group-title="50.7体育频特",Astro EPL 1 backup
+http://50.7.233.114:8278/go_assp1x/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Football" group-title="50.7体育频特",Astro Football
+http://50.7.233.114:8278/go_assp4/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Golf" group-title="50.7体育频特",Astro Golf
+http://50.7.233.114:8278/Agolf/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Grandstand" group-title="50.7体育频特",Astro Grandstand
+http://50.7.233.114:8278/go_assp3/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Premier League 1" group-title="50.7体育频特",Astro Premier League 1
+http://50.7.233.114:8278/go_assp1/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Premier League 2" group-title="50.7体育频特",Astro Premier League 2
+http://50.7.233.114:8278/go_assp2/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Sports Plus" group-title="50.7体育频特",Astro Sports Plus
+http://50.7.233.114:8278/go_sportsplus/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro W-Sports" group-title="50.7体育频特",Astro W-Sports
+http://50.7.233.114:8278/go_assp5/playlist.m3u8
+#EXTINF:-1 tvg-name="Fight Sports" group-title="50.7体育频特",Fight Sports
+http://50.7.233.114:8278/Fs/playlist.m3u8
+#EXTINF:-1 tvg-name="NBA TV" group-title="50.7体育频特",NBA TV
+http://50.7.233.114:8278/Nba/playlist.m3u8
+#EXTINF:-1 tvg-name="RTM Sports HD" group-title="50.7体育频特",RTM Sports HD
+http://50.7.233.114:8278/Rtmsport/playlist.m3u8
+#EXTINF:-1 tvg-name="Rugby Pass TV" group-title="50.7体育频特",Rugby Pass TV
+http://50.7.233.114:8278/Rugbypasstv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports Cricket" group-title="50.7体育频特",Sky sports Cricket
+http://50.7.233.114:8278/tiankongcricket/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports EPL" group-title="50.7体育频特",Sky sports EPL
+http://50.7.233.114:8278/tiankongepl/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports F1" group-title="50.7体育频特",Sky sports F1
+http://50.7.233.114:8278/tiankongf1/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports Main Event" group-title="50.7体育频特",Sky sports Main Event
+http://50.7.233.114:8278/tiankongmain/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports Mix" group-title="50.7体育频特",Sky sports Mix
+http://50.7.233.114:8278/tiankongmix/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky sports News" group-title="50.7体育频特",Sky sports News
+http://50.7.233.114:8278/tiankongnews/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Ten 1" group-title="50.7体育频特",Sony Ten 1
+http://50.7.233.114:8278/ten1_raj/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Ten 2" group-title="50.7体育频特",Sony Ten 2
+http://50.7.233.114:8278/ten2_raj/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Ten 3" group-title="50.7体育频特",Sony Ten 3
+http://50.7.233.114:8278/ten3_raj/playlist.m3u8
+#EXTINF:-1 tvg-name="SPOTV 1" group-title="50.7体育频特",SPOTV 1
+http://50.7.233.114:8278/go_spotv/playlist.m3u8
+#EXTINF:-1 tvg-name="SPOTV 2" group-title="50.7体育频特",SPOTV 2
+http://50.7.233.114:8278/go_spotv2/playlist.m3u8
+#EXTINF:-1 tvg-name="Supersports 1" group-title="50.7体育频特",Supersports 1
+http://50.7.233.114:8278/Assp1/playlist.m3u8
+#EXTINF:-1 tvg-name="Supersports 2" group-title="50.7体育频特",Supersports 2
+http://50.7.233.114:8278/Assp2/playlist.m3u8
+#EXTINF:-1 tvg-name="Supersports 3" group-title="50.7体育频特",Supersports 3
+http://50.7.233.114:8278/Assp3/playlist.m3u8
+#EXTINF:-1 tvg-name="Supersports 4" group-title="50.7体育频特",Supersports 4
+http://50.7.233.114:8278/Assp4/playlist.m3u8
+#EXTINF:-1 tvg-name="Tnt Sports 1" group-title="50.7体育频特",Tnt Sports 1
+http://50.7.233.114:8278/6fac0aaead/playlist.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 2" group-title="50.7体育频特",TNT Sports 2
+http://50.7.233.114:8278/d9a76a79cc/playlist.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 3" group-title="50.7体育频特",TNT Sports 3
+http://50.7.233.114:8278/5fea4d73db/playlist.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 4" group-title="50.7体育频特",TNT Sports 4
+http://50.7.233.114:8278/tntsport4/playlist.m3u8
+#EXTINF:-1 tvg-name="WWE" group-title="50.7体育频特",WWE
+http://50.7.233.114:8278/Wwe/playlist.m3u8
+#EXTINF:-1 tvg-name="Animax" group-title="50.7电影频特",Animax
+http://50.7.233.114:8278/Animax/playlist.m3u8
+#EXTINF:-1 tvg-name="Astrol Kplus" group-title="50.7电影频特",Astrol Kplus
+http://50.7.233.114:8278/Kplus/playlist.m3u8
+#EXTINF:-1 tvg-name="Axn HD" group-title="50.7电影频特",Axn HD
+http://50.7.233.114:8278/Axn/playlist.m3u8
+#EXTINF:-1 tvg-name="Celestial Classic" group-title="50.7电影频特",Celestial Classic
+http://50.7.233.114:8278/Celestial2/playlist.m3u8
+#EXTINF:-1 tvg-name="Celestial Movies HD" group-title="50.7电影频特",Celestial Movies HD
+http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="50.7电影频特",Cinemax
+http://50.7.233.114:8278/Cinemax/playlist.m3u8
+#EXTINF:-1 tvg-name="Dreamworks" group-title="50.7电影频特",Dreamworks
+http://50.7.233.114:8278/Dreamworks/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO HD" group-title="50.7电影频特",HBO HD
+http://50.7.233.114:8278/Hbo/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Family" group-title="50.7电影频特",HBO Family
+http://50.7.233.114:8278/Hbofamily/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Hits" group-title="50.7电影频特",HBO Hits
+http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Signature" group-title="50.7电影频特",HBO Signature
+http://50.7.233.114:8278/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-name="Hits" group-title="50.7电影频特",Hits
+http://50.7.233.114:8278/Hits/playlist.m3u8
+#EXTINF:-1 tvg-name="Hits Movie" group-title="50.7电影频特",Hits Movie
+http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
+#EXTINF:-1 tvg-name="Movies Now HD" group-title="50.7电影频特",Movies Now HD
+http://50.7.233.114:8278/moviesnow_raj/playlist.m3u8
+#EXTINF:-1 tvg-name="One" group-title="50.7电影频特",One
+http://50.7.233.114:8278/One/playlist.m3u8
+#EXTINF:-1 tvg-name="Paramount Network" group-title="50.7电影频特",Paramount Network
+http://50.7.233.114:8278/Paramountnetwork/playlist.m3u8
+#EXTINF:-1 tvg-name="Rock Actions" group-title="50.7电影频特",Rock Actions
+http://50.7.233.114:8278/Rockaction/playlist.m3u8
+#EXTINF:-1 tvg-name="Rock Entertainment" group-title="50.7电影频特",Rock Entertainment
+http://50.7.233.114:8278/Rockentertain/playlist.m3u8
+#EXTINF:-1 tvg-name="SCM" group-title="50.7电影频特",SCM
+http://50.7.233.114:8278/Weishimovie/playlist.m3u8
+#EXTINF:-1 tvg-name="Star Movies HD" group-title="50.7电影频特",Star Movies HD
+http://50.7.233.114:8278/starmovies_raj/playlist.m3u8
+#EXTINF:-1 tvg-name="Thrill" group-title="50.7电影频特",Thrill
+http://50.7.233.114:8278/Thrill/playlist.m3u8
+#EXTINF:-1 tvg-name="tvN Movie" group-title="50.7电影频特",tvN Movie
+http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
+#EXTINF:-1 tvg-name="Warner TV" group-title="50.7电影频特",Warner TV
+http://50.7.233.114:8278/WarnerTV/playlist.m3u8
+#EXTINF:-1 tvg-name="Animal_Planet" group-title="50.7纪录频特",Animal_Planet
+http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Animal Planet (Eng)" group-title="50.7纪录频特",Animal Planet (Eng)
+http://50.7.233.114:8278/AnimalPlanet/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Earth HD" group-title="50.7纪录频特",BBC Earth HD
+http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Earth Lifestyle" group-title="50.7纪录频特",BBC Earth Lifestyle
+http://50.7.233.114:8278/bbclifestyle_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="CI" group-title="50.7纪录频特",CI
+http://50.7.233.114:8278/ci_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Asia" group-title="50.7纪录频特",Discovery Asia
+http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery HD" group-title="50.7纪录频特",Discovery HD
+http://50.7.233.114:8278/discoveryhd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Fashion TV" group-title="50.7纪录频特",Fashion TV
+http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="Foodnetwork Hd" group-title="50.7纪录频特",Foodnetwork Hd
+http://50.7.233.114:8278/Foodnetwork/playlist.m3u8
+#EXTINF:-1 tvg-name="HGTV" group-title="50.7纪录频特",HGTV
+http://50.7.233.114:8278/HGTV/playlist.m3u8
+#EXTINF:-1 tvg-name="History" group-title="50.7纪录频特",History
+http://50.7.233.114:8278/History/playlist.m3u8
+#EXTINF:-1 tvg-name="NatGeo HD" group-title="50.7纪录频特",NatGeo HD
+http://50.7.233.114:8278/Natgeo/playlist.m3u8
+#EXTINF:-1 tvg-name="Natgeo_HD" group-title="50.7纪录频特",Natgeo_HD
+http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="NatGeo Wild HD" group-title="50.7纪录频特",NatGeo Wild HD
+http://50.7.233.114:8278/Natgeowild/playlist.m3u8
+#EXTINF:-1 tvg-name="NatGeo_Wild HD" group-title="50.7纪录频特",NatGeo_Wild HD
+http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="50.7纪录频特",TLC
+http://50.7.233.114:8278/Tlc/playlist.m3u8
 http://node502.cqcqcq.run:4022/rtp/232.0.0.109:8702#EXTINF:-1 tvg-name="CHC动作电影" group-title="🐶┃影视频道",CHC动作电影
 http://mg.hmysapp.cn:177/偷源狗/咪咕央视/CHC动作电影.php?id=301$IPV4•线路1
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="🐶┃影视频道",CHC动作电影
