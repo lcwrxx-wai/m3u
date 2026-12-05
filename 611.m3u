@@ -806,42 +806,6 @@ https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 tvg-name="6ter" group-title="🎬 电影频道",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="7/8TV" group-title="Entertainment",7/8TV
-http://213.91.179.28:8000/play/a0cn
-#EXTINF:-1 tvg-name="7Gold" group-title="Entertainment",7Gold
-https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
-#EXTINF:-1 tvg-name="7thHeaven" group-title="Entertainment",7thHeaven
-https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8
-#EXTINF:-1 tvg-name="7thHeavenDK" group-title="Entertainment",7thHeavenDK
-https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
-#EXTINF:-1 tvg-name="7thHeavenNO" group-title="Entertainment",7thHeavenNO
-https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8
-#EXTINF:-1 tvg-name="13E" group-title="Entertainment",13E
-https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
-#EXTINF:-1 tvg-name="13Realities" group-title="Entertainment",13Realities
-https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
-#EXTINF:-1 tvg-name="13T" group-title="Entertainment",13T
-https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-#EXTINF:-1 tvg-name="16AnnieIncinta" group-title="Entertainment",16AnnieIncinta
-https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
-#EXTINF:-1 tvg-name="24HourFreeMovies" group-title="Entertainment",24HourFreeMovies
-https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
-#EXTINF:-1 tvg-name="30ASidewalks" group-title="Entertainment",30ASidewalks
-https://30a-tv.com/sidewalks.m3u8
-#EXTINF:-1 tvg-name="30ATelevisionChannel" group-title="Entertainment",30ATelevisionChannel
-https://30a-tv.com/feeds/masters/30atv.m3u8
-#EXTINF:-1 tvg-name="48Hours" group-title="Entertainment",48Hours
-https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
-#EXTINF:-1 tvg-name="48HoursCA" group-title="Entertainment",48HoursCA
-https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
-#EXTINF:-1 tvg-name="50CentAction" group-title="Entertainment",50CentAction
-https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
-#EXTINF:-1 tvg-name="70sCinema" group-title="Entertainment",70sCinema
-https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
-#EXTINF:-1 tvg-name="80sRewind" group-title="Entertainment",80sRewind
-https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-#EXTINF:-1 tvg-name="90sThrowback" group-title="Entertainment",90sThrowback
-https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 #EXTINF:-1 tvg-name="风云音乐" group-title="🎵 音乐频道",风云音乐
 https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="2019火爆DJ串烧第一期" group-title="🎵 音乐频道",2019火爆DJ串烧第一期
