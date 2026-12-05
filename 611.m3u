@@ -2030,66 +2030,6 @@ http://61.221.215.25:8800/hls/55/index.m3u8
 http://61.221.215.25:8800/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="TVBS新闻" group-title="台湾",TVBS新闻
 http://61.221.215.25:8800/hls/9/index.m3u8
-#EXTINF:-1 tvg-name="华藏卫视" group-title="台湾",华藏卫视
-http://61.216.67.119:1935/HZTV/HZTV/chunklist.m3u8
-#EXTINF:-1 tvg-name="华藏卫视" group-title="台湾",华藏卫视
-http://61.216.67.119:1935/HZTV/HZTV/playlist.m3u8
-#EXTINF:-1 tvg-name="生命电视" group-title="台湾",生命电视
-http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
-#EXTINF:-1 tvg-name="台湾|唯心WXTV2" group-title="台湾",台湾|唯心WXTV2
-http://61.216.67.119:1935/wxtv/wxtv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="人间卫视" group-title="台湾",人间卫视
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-#EXTINF:-1 tvg-name="人间卫视" group-title="台湾",人间卫视
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1 tvg-name="民视" group-title="台湾",民视
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv002
-#EXTINF:-1 tvg-name="中视" group-title="台湾",中视
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv040
-#EXTINF:-1 tvg-name="华视" group-title="台湾",华视
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv041
-#EXTINF:-1 tvg-name="三立综合" group-title="台湾",三立综合
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live207
-#EXTINF:-1 tvg-name="东森新闻" group-title="台湾",东森新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv152
-#EXTINF:-1 tvg-name="台视新闻" group-title="台湾",台视新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv051
-#EXTINF:-1 tvg-name="华视新闻" group-title="台湾",华视新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv052
-#EXTINF:-1 tvg-name="民视新闻" group-title="台湾",民视新闻
-https://www.caonizuzong.cc.cd/4gtv?id=live-ftv13
-#EXTINF:-1 tvg-name="三立新闻iNEWS" group-title="台湾",三立新闻iNEWS
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089
-#EXTINF:-1 tvg-name="TVBS新闻" group-title="台湾",TVBS新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv072
-#EXTINF:-1 tvg-name="TVBS" group-title="台湾",TVBS
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv073
-#EXTINF:-1 tvg-name="东森财经新闻" group-title="台湾",东森财经新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv153
-#EXTINF:-1 tvg-name="中视新闻" group-title="台湾",中视新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv074
-#EXTINF:-1 tvg-name="中天新闻" group-title="台湾",中天新闻
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv009
-#EXTINF:-1 tvg-name="寰宇新闻" group-title="台湾",寰宇新闻
-https://www.caonizuzong.cc.cd/4gtv?id=litv-longturn14
-#EXTINF:-1 tvg-name="寰宇新闻台湾" group-title="台湾",寰宇新闻台湾
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv156
-#EXTINF:-1 tvg-name="民视第一" group-title="台湾",民视第一
-https://www.caonizuzong.cc.cd/4gtv/?id=4gtv-4gtv003
-#EXTINF:-1 tvg-name="民视台湾" group-title="台湾",民视台湾
-https://www.caonizuzong.cc.cd/4gtv/?id=4gtv-4gtv001
-#EXTINF:-1 tvg-name="TVBS精采" group-title="台湾",TVBS精采
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv067
-#EXTINF:-1 tvg-name="大爱电视" group-title="台湾",大爱电视
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv007
-#EXTINF:-1 tvg-name="中视经典" group-title="台湾",中视经典
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv080
-#EXTINF:-1 tvg-name="好消息" group-title="台湾",好消息
-https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv16
-#EXTINF:-1 tvg-name="好消息2" group-title="台湾",好消息2
-https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv17
-#EXTINF:-1 tvg-name="客家电视" group-title="台湾",客家电视
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv043
 #EXTINF:-1 tvg-name="八大综综艺" group-title="台湾",八大综综艺
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv039
 #EXTINF:-1 tvg-name="中视菁采" group-title="台湾",中视菁采
@@ -2116,40 +2056,7 @@ https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live030
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv018
 #EXTINF:-1 tvg-name="ELTV生活英语" group-title="台湾",ELTV生活英语
 https://www.caonizuzong.cc.cd/4gtv?id=litv-longturn20
-#EXTINF:-1 tvg-name="Nick Jr. 儿童频道" group-title="台湾",Nick Jr. 儿童频道
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live032
-#EXTINF:-1 tvg-name="尼克儿童频道" group-title="台湾",尼克儿童频道
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live105
-#EXTINF:-1 tvg-name="DreamWorks 梦工厂动画" group-title="台湾",DreamWorks 梦工厂动画
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live017
-#EXTINF:-1 tvg-name="靖天卡通" group-title="台湾",靖天卡通
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv044
-#EXTINF:-1 tvg-name="靖洋卡通Nice Bingo" group-title="台湾",靖洋卡通Nice Bingo
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv057
-#EXTINF:-1 tvg-name="MOMO亲子" group-title="台湾",MOMO亲子
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live107
-#EXTINF:-1 tvg-name="东森购物一" group-title="台湾",东森购物一
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-ive047
-#EXTINF:-1 tvg-name="Bloomberg TV" group-title="台湾",Bloomberg TV
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-ive059
-#EXTINF:-1 tvg-name="SBN全球财经" group-title="台湾",SBN全球财经
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live060
-#EXTINF:-1 tvg-name="寰宇财经" group-title="台湾",寰宇财经
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv158
-#EXTINF:-1 tvg-name="东森购物二" group-title="台湾",东森购物二
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live046
-#EXTINF:-1 tvg-name="民视综艺" group-title="台湾",民视综艺
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv004
-#EXTINF:-1 tvg-name="猪哥亮歌厅秀" group-title="台湾",猪哥亮歌厅秀
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv006
-#EXTINF:-1 tvg-name="靖天育乐" group-title="台湾",靖天育乐
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv062
-#EXTINF:-1 tvg-name="靖天国际" group-title="台湾",靖天国际
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv063
-#EXTINF:-1 tvg-name="靖天欢乐" group-title="台湾",靖天欢乐
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv054
-#EXTINF:-1 tvg-name="靖天资讯" group-title="台湾",靖天资讯
-https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv065
 #EXTINF:-1 tvg-name="TVBS欢乐" group-title="台湾",TVBS欢乐
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv068
 #EXTINF:-1 tvg-name="TVBS综艺" group-title="台湾",TVBS综艺
@@ -4815,36 +4722,6 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709237.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709241.m3u8
 #EXTINF:-1 tvg-name="AXN[미드]" group-title="影視頻道",AXN[미드]
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709180.m3u8
-#EXTINF:-1 tvg-name="壹新聞 HD" group-title="新聞頻道",壹新聞 HD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488993.m3u8
-#EXTINF:-1 tvg-name="民视新闻台" group-title="新聞頻道",民视新闻台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/479210.m3u8
-#EXTINF:-1 tvg-name="三立新聞 HD" group-title="新聞頻道",三立新聞 HD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/492922.m3u8
-#EXTINF:-1 tvg-name="东森财经新闻" group-title="新聞頻道",东森财经新闻
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477062.m3u8
-#EXTINF:-1 tvg-name="非凡新聞" group-title="新聞頻道",非凡新聞
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477083.m3u8
-#EXTINF:-1 tvg-name="华视新闻" group-title="新聞頻道",华视新闻
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476266.m3u8
-#EXTINF:-1 tvg-name="寰宇新聞台" group-title="新聞頻道",寰宇新聞台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476270.m3u8
-#EXTINF:-1 tvg-name="SBN全球財經" group-title="新聞頻道",SBN全球財經
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708894.m3u8
-#EXTINF:-1 tvg-name="寰宇新聞台湾台" group-title="新聞頻道",寰宇新聞台湾台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708931.m3u8
-#EXTINF:-1 tvg-name="台视新闻 HD" group-title="新聞頻道",台视新闻 HD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476268.m3u8
-#EXTINF:-1 tvg-name="彭博财经台" group-title="新聞頻道",彭博财经台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493132.m3u8
-#EXTINF:-1 tvg-name="TVB NEWS HD" group-title="新聞頻道",TVB NEWS HD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
-#EXTINF:-1 tvg-name="BBC News" group-title="新聞頻道",BBC News
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709032.m3u8
-#EXTINF:-1 tvg-name="ABC News Live" group-title="新聞頻道",ABC News Live
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709393.m3u8
-#EXTINF:-1 tvg-name="日テレNEWS24" group-title="新聞頻道",日テレNEWS24
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709232.m3u8
 #EXTINF:-1 tvg-name="Discovery" group-title="紀實頻道",Discovery
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476277.m3u8
 #EXTINF:-1 tvg-name="TLC旅遊台" group-title="紀實頻道",TLC旅遊台
