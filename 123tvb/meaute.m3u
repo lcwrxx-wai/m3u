@@ -13,6 +13,12 @@ https://cdn.qd.je/163189/tvbd
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="" group-title="🇭🇰香港",TVB1
 https://cdn.qd.je/163189/tvb1
+#EXTINF:-1 tvg-id="MyTvSuper" tvg-name="MyTvSuper" tvg-logo="" group-title="🇭🇰香港",MyTvSuper
+http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u6e6q5tb878bdvdw3dg6whpyza57wgct.flv
+#EXTINF:-1 tvg-id="super综艺游戏节目" tvg-name="super综艺游戏节目" tvg-logo="" group-title="🇭🇰香港",super综艺游戏节目
+http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+#EXTINF:-1 tvg-id="super爱回家" tvg-name="super爱回家" tvg-logo="" group-title="🇭🇰香港",super爱回家
+http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
 #EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
 http://qingyi.7766.org:7003/0.ts
 #EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
