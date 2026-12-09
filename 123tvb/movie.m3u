@@ -1815,3 +1815,691 @@ https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/am
 https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8$LR•IPV4•2『线路2』
 #EXTINF:-1 tvg-id="XPTV US" tvg-name="XPTV US" group-title="电影点播",XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8$LR•IPV4
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+https://live.metshop.top/douyu/6763930
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+https://www.goodiptv.club/douyu/6763930
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://183.237.95.108:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://home.scanflove.com:7788/rtp/235.254.198.247:7980
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://198.204.228.26/live/chcdz.m3u8
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://liuwenxiaokevin.top:14044/rtp/233.18.204.174:5140
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+https://live.264788.xyz/channel/chcdongzuodianying?streamid=93acb2d859f1483a3fe6f3a46516506f&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="" group-title="🎞电影频道",CHC动作电影
+http://116.237.170.51:7788/644368714
+#EXTINF:-1 tvg-id="CHC高清电影" tvg-name="CHC高清电影" tvg-logo="" group-title="🎞电影频道",CHC高清电影
+http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+http://198.204.228.26/live/chcjt.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+http://192.151.150.154/live/chcjt.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+http://107.150.60.122/live/chcjt.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+https://live.264788.xyz/channel/chcjiatingyingyuan?streamid=793fab686a474d798d627cd73c70d613&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="" group-title="🎞电影频道",CHC家庭影院
+http://116.237.170.51:7788/644368373
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="" group-title="🎞电影频道",CHC影迷电影
+http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="" group-title="🎞电影频道",CHC影迷电影
+http://192.151.150.154/live/chchd.m3u8
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="" group-title="🎞电影频道",CHC影迷电影
+http://liuwenxiaokevin.top:14044/rtp/233.18.204.175:5140
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="" group-title="🎞电影频道",CHC影迷电影
+https://live.264788.xyz/channel/chcyingmidianying?streamid=cba6f50f29e98905aa48ac42cd5864c8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="" group-title="🎞电影频道",CHC影迷电影
+https://live.264788.xyz/channel/chcyingmidianying?streamid=af62547c4c8be0ef4a658f4b4853388f&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" tvg-logo="" group-title="🎞电影频道",纬来电影台
+https://tv.iill.top/x/wldy
+#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" tvg-logo="" group-title="🎞电影频道",纬来电影台
+https://smt.iktv.ddns-ip.net/Smart.php?id=videolandmovie
+#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" tvg-logo="" group-title="🎞电影频道",纬来电影台
+https://tv.iill.top/x/wldy&token=886bce813f2cd4e37742d034db073fb39288ecfa7b0e43b20307dd9a2b2d0bdc
+#EXTINF:-1 tvg-id="靖天映画" tvg-name="靖天映画" tvg-logo="" group-title="🎞电影频道",靖天映画
+http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv055
+#EXTINF:-1 tvg-id="靖天戏剧" tvg-name="靖天戏剧" tvg-logo="" group-title="🎞电影频道",靖天戏剧
+http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv058
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+http://cdn8.163189.xyz/163189/lhdy
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+http://iptv.4666888.xyz/iptv2A.php?id=45
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+https://tv.iill.top/litv/litv-xinchuang03&token=64dfab7d277fb4d077399111da9e93da17d7b222e682e7af6fdc6e67ce30d807
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+https://tv.iill.top/litv/litv-longturn03
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+https://tv.iill.top/litv/litv-xinchuang03&token=48647e68dff68838be9995450d03bed19da39b180b8d1b08a21fbc77deed3dde
+#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="" group-title="🎞电影频道",龙华电影台
+http://xtvantsc.xyz/litv_ts.php?id=litv-longturn03
+#EXTINF:-1 tvg-id="龙华卡通台" tvg-name="龙华卡通台" tvg-logo="" group-title="🎞电影频道",龙华卡通台
+https://cdn8.163189.xyz/live/lhkt/stream.m3u8
+#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="" group-title="🎞电影频道",东森洋片
+https://live.catvod.com/live.php?id=ettvwestern
+#EXTINF:-1 tvg-id="浙江影视" tvg-name="浙江影视" tvg-logo="" group-title="🎞电影频道",浙江影视
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
+#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="" group-title="🎞电影频道",浙江教科影视
+http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
+#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="" group-title="🎞电影频道",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="" group-title="🎞电影频道",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="" group-title="🎞电影频道",湖北影视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbys
+#EXTINF:-1 tvg-id="绍兴文化影视" tvg-name="绍兴文化影视" tvg-logo="" group-title="🎞电影频道",绍兴文化影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
+#EXTINF:-1 tvg-id="绍兴文化影视" tvg-name="绍兴文化影视" tvg-logo="" group-title="🎞电影频道",绍兴文化影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 tvg-id="上虞文化影视" tvg-name="上虞文化影视" tvg-logo="" group-title="🎞电影频道",上虞文化影视
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-id="万州影视" tvg-name="万州影视" tvg-logo="" group-title="🎞电影频道",万州影视
+http://123.146.162.24:8017/d4ceB1a/1000/live.m3u8
+#EXTINF:-1 tvg-id="东阳影视生活" tvg-name="东阳影视生活" tvg-logo="" group-title="🎞电影频道",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-id="星空卫视" tvg-name="星空卫视" tvg-logo="" group-title="🎞电影频道",星空卫视
+http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="淘电影" tvg-name="淘电影" tvg-logo="" group-title="🎞电影频道",淘电影
+http://ydl.yueyaoxian.top:8686/rtp/239.3.1.250:8001
+#EXTINF:-1 tvg-id="淘剧场" tvg-name="淘剧场" tvg-logo="" group-title="🎞电影频道",淘剧场
+http://ydl.yueyaoxian.top:8686/rtp/239.3.1.95:8001
+#EXTINF:-1 tvg-id="淘娱乐" tvg-name="淘娱乐" tvg-logo="" group-title="🎞电影频道",淘娱乐
+http://ydl.yueyaoxian.top:8686/rtp/239.3.1.100:8001
+#EXTINF:-1 tvg-id="黑莓电影" tvg-name="黑莓电影" tvg-logo="" group-title="🎞电影频道",黑莓电影
+https://live.264788.xyz/channel/heimeidianying?streamid=1b32cef95de9f8ad569ac3a133ae72f8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="黑莓电影" tvg-name="黑莓电影" tvg-logo="" group-title="🎞电影频道",黑莓电影
+https://live.264788.xyz/channel/heimeidianying?streamid=0f69ac869129727458832b942c7e0b26&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=cwjd
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://221.7.49.226:50085/tsfile/live/0018_3.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://183.129.255.66:8480/hls/50/index.m3u8
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lgs
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://38.75.136.137:98/gslb/dsdqpub/lgs.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="" group-title="🎞电影频道",重温经典
+http://38.75.136.137:98/gslb/dsdqpub/cwjd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="" group-title="🎞电影频道",IPTV经典电影
+http://www.ljun.cc:4022/rtp/239.3.1.195:9024
+#EXTINF:-1 tvg-id="九品芝麻官" tvg-name="九品芝麻官" tvg-logo="" group-title="🎞电影频道",九品芝麻官
+https://txmov2.a.kwimgs.com/upic/2021/12/28/11/BMjAyMTEyMjgxMTIyMTJfNDAzMDAxOTlfNjM2NjgxODA5MTBfMF8z_bF_Bcc38a845b4b4994898062a76d3958bdc.mp4
+#EXTINF:-1 tvg-id="九品芝麻官" tvg-name="九品芝麻官" tvg-logo="" group-title="🎞电影频道",九品芝麻官
+https://alimov2.a.kwimgs.com/upic/2021/12/28/11/BMjAyMTEyMjgxMTIyMTJfNDAzMDAxOTlfNjM2NjgxODA5MTBfMF8z_b_B6a0bcfcdbdaac183fa7dcbcd3e11bcaf.mp4
+#EXTINF:-1 tvg-id="九品芝麻官" tvg-name="九品芝麻官" tvg-logo="" group-title="🎞电影频道",九品芝麻官
+https://s5.bfengbf.com/video/xinjiupinzhimaguan2024/HD/index.m3u8
+#EXTINF:-1 tvg-id="整蛊专家" tvg-name="整蛊专家" tvg-logo="" group-title="🎞电影频道",整蛊专家
+https://www.goodiptv.club/huya/30631784
+#EXTINF:-1 tvg-id="逃学威龙" tvg-name="逃学威龙" tvg-logo="" group-title="🎞电影频道",逃学威龙
+https://vip.ffzy-play6.com/20221112/6101_3ea56df6/index.m3u8
+#EXTINF:-1 tvg-id="喜剧之王" tvg-name="喜剧之王" tvg-logo="" group-title="🎞电影频道",喜剧之王
+https://www.goodiptv.club/huya/30631741
+#EXTINF:-1 tvg-id="食神" tvg-name="食神" tvg-logo="" group-title="🎞电影频道",食神
+https://vip1.lz-cdn1.com/20220529/6978_1a75616d/index.m3u8
+#EXTINF:-1 tvg-id="算死草" tvg-name="算死草" tvg-logo="" group-title="🎞电影频道",算死草
+https://vip.ffzy-play6.com/20221112/6085_3636efbb/index.m3u8
+#EXTINF:-1 tvg-id="无敌幸运星" tvg-name="无敌幸运星" tvg-logo="" group-title="🎞电影频道",无敌幸运星
+https://vip.lzcdn2.com/20220407/2580_ec3de2c7/index.m3u8
+#EXTINF:-1 tvg-id="唐伯虎点秋香" tvg-name="唐伯虎点秋香" tvg-logo="" group-title="🎞电影频道",唐伯虎点秋香
+https://ukzy.ukubf4.com/20220407/wnsgZzX9/index.m3u8
+#EXTINF:-1 tvg-id="家有喜事" tvg-name="家有喜事" tvg-logo="" group-title="🎞电影频道",家有喜事
+https://vip.ffzy-play6.com/20221129/9285_97e3dfc9/index.m3u8
+#EXTINF:-1 tvg-id="开心鬼" tvg-name="开心鬼" tvg-logo="" group-title="🎞电影频道",开心鬼
+https://yzzy.play-cdn4.com/20220603/16502_e52ab28d/index.m3u8
+#EXTINF:-1 tvg-id="最佳拍档" tvg-name="最佳拍档" tvg-logo="" group-title="🎞电影频道",最佳拍档
+https://vip1.lz-cdn1.com/20220404/974_19ca563c/index.m3u8
+#EXTINF:-1 tvg-id="追龙" tvg-name="追龙" tvg-logo="" group-title="🎞电影频道",追龙
+https://vip1.lz-cdn7.com/20230114/13480_37708213/index.m3u8
+#EXTINF:-1 tvg-id="追龙" tvg-name="追龙" tvg-logo="" group-title="🎞电影频道",追龙
+https://vip.lz-cdn3.com/20230114/17139_eada9788/index.m3u8
+#EXTINF:-1 tvg-id="追龙" tvg-name="追龙" tvg-logo="" group-title="🎞电影频道",追龙
+https://vip1.lz-cdn7.com/20230114/13479_8b26d28b/index.m3u8
+#EXTINF:-1 tvg-id="追龙" tvg-name="追龙" tvg-logo="" group-title="🎞电影频道",追龙
+https://vip.lz-cdn3.com/20230114/17138_566e4f20/index.m3u8
+#EXTINF:-1 tvg-id="警察故事" tvg-name="警察故事" tvg-logo="" group-title="🎞电影频道",警察故事
+https://ukzy.ukubf3.com/20220402/N3nfxJ6i/index.m3u8
+#EXTINF:-1 tvg-id="警察故事" tvg-name="警察故事" tvg-logo="" group-title="🎞电影频道",警察故事
+https://cdn.yzzy33-play.com/20260219/8215_1e0feeaf/2100k/hls/mixed.m3u8
+#EXTINF:-1 tvg-id="警察故事" tvg-name="警察故事" tvg-logo="" group-title="🎞电影频道",警察故事
+https://vip.lz-cdn3.com/20230708/20121_83308085/index.m3u8
+#EXTINF:-1 tvg-id="警察故事" tvg-name="警察故事" tvg-logo="" group-title="🎞电影频道",警察故事
+https://vip.ffzy-play6.com/20221129/9292_f6b1a849/index.m3u8
+#EXTINF:-1 tvg-id="警察故事" tvg-name="警察故事" tvg-logo="" group-title="🎞电影频道",警察故事
+https://vip.ffzy-play7.com/20221206/8266_97359a93/index.m3u8
+#EXTINF:-1 tvg-id="醉拳" tvg-name="醉拳" tvg-logo="" group-title="🎞电影频道",醉拳
+https://v.cdnlz17.com/20231007/28440_254ed508/index.m3u8
+#EXTINF:-1 tvg-id="醉拳" tvg-name="醉拳" tvg-logo="" group-title="🎞电影频道",醉拳
+https://vip.lzcdn2.com/20220528/7719_845dbb4a/index.m3u8
+#EXTINF:-1 tvg-id="黄飞鸿" tvg-name="黄飞鸿" tvg-logo="" group-title="🎞电影频道",黄飞鸿
+https://vip1.lz-cdn7.com/20230207/14003_9982b9a3/index.m3u8
+#EXTINF:-1 tvg-id="黄飞鸿" tvg-name="黄飞鸿" tvg-logo="" group-title="🎞电影频道",黄飞鸿
+https://vip1.lz-cdn7.com/20230516/16018_9efb1929/index.m3u8
+#EXTINF:-1 tvg-id="黄飞鸿" tvg-name="黄飞鸿" tvg-logo="" group-title="🎞电影频道",黄飞鸿
+https://vip1.lz-cdn6.com/20220507/8224_ec5b2831/index.m3u8
+#EXTINF:-1 tvg-id="少林寺" tvg-name="少林寺" tvg-logo="" group-title="🎞电影频道",少林寺
+https://vip1.lz-cdn7.com/20230124/13737_03bd1d60/index.m3u8
+#EXTINF:-1 tvg-id="少林寺" tvg-name="少林寺" tvg-logo="" group-title="🎞电影频道",少林寺
+https://vip1.lz-cdn7.com/20230124/13738_72bb3070/index.m3u8
+#EXTINF:-1 tvg-id="少林寺" tvg-name="少林寺" tvg-logo="" group-title="🎞电影频道",少林寺
+https://vip.lz-cdn16.com/20230307/11742_1d18c51c/index.m3u8
+#EXTINF:-1 tvg-id="少林寺" tvg-name="少林寺" tvg-logo="" group-title="🎞电影频道",少林寺
+https://vip.ffzy-play.com/20221015/881_3dbc4077/index.m3u8
+#EXTINF:-1 tvg-id="太极张三丰" tvg-name="太极张三丰" tvg-logo="" group-title="🎞电影频道",太极张三丰
+https://cdn8.yzzy-tv-cdn.com/20220713/4780_8d927b57/index.m3u8
+#EXTINF:-1 tvg-id="英雄本色" tvg-name="英雄本色" tvg-logo="" group-title="🎞电影频道",英雄本色
+https://vip1.lz-cdn7.com/20230411/15302_abc7c33b/index.m3u8
+#EXTINF:-1 tvg-id="英雄本色" tvg-name="英雄本色" tvg-logo="" group-title="🎞电影频道",英雄本色
+https://vip1.lz-cdn7.com/20230411/15301_64c1550f/index.m3u8
+#EXTINF:-1 tvg-id="喋血双雄" tvg-name="喋血双雄" tvg-logo="" group-title="🎞电影频道",喋血双雄
+https://vip1.lz-cdn1.com/20220404/845_991347dd/index.m3u8
+#EXTINF:-1 tvg-id="纵横四海" tvg-name="纵横四海" tvg-logo="" group-title="🎞电影频道",纵横四海
+https://vip.ffzy-play7.com/20221112/3463_4e05c55e/index.m3u8
+#EXTINF:-1 tvg-id="赌神" tvg-name="赌神" tvg-logo="" group-title="🎞电影频道",赌神
+https://vip.ffzy-online.com/20221017/865_74da177a/index.m3u8
+#EXTINF:-1 tvg-id="上海滩" tvg-name="上海滩" tvg-logo="" group-title="🎞电影频道",上海滩
+http://song.mvbox.cn/mv/07/90518407-4.mp4
+#EXTINF:-1 tvg-id="赌侠" tvg-name="赌侠" tvg-logo="" group-title="🎞电影频道",赌侠
+https://vip.ffzy-online.com/20221017/873_cf765959/index.m3u8
+#EXTINF:-1 tvg-id="无间道" tvg-name="无间道" tvg-logo="" group-title="🎞电影频道",无间道
+https://alimov2.a.kwimgs.com/upic/2021/02/09/10/BMjAyMTAyMDkxMDQ0NThfNDAzMDAxOTlfNDM4NTkyODc0MjhfMF8z_b_Bce206fcc2f84121a4d887259d7c5100b.mp4
+#EXTINF:-1 tvg-id="鹿鼎记" tvg-name="鹿鼎记" tvg-logo="" group-title="🎞电影频道",鹿鼎记
+http://live.iill.top/huya.php?id=23865080
+#EXTINF:-1 tvg-id="五福星" tvg-name="五福星" tvg-logo="" group-title="🎞电影频道",五福星
+http://www.goodiptv.club/huya/11282233
+#EXTINF:-1 tvg-id="五福星" tvg-name="五福星" tvg-logo="" group-title="🎞电影频道",五福星
+https://live.metshop.top/huya/11282233
+#EXTINF:-1 tvg-id="五福星" tvg-name="五福星" tvg-logo="" group-title="🎞电影频道",五福星
+https://www.goodiptv.club/huya/11282233
+#EXTINF:-1 tvg-id="僵尸先生" tvg-name="僵尸先生" tvg-logo="" group-title="🎞电影频道",僵尸先生
+https://vip.ffzy-play7.com/20230507/24165_799a7b4a/index.m3u8
+#EXTINF:-1 tvg-id="一眉道人" tvg-name="一眉道人" tvg-logo="" group-title="🎞电影频道",一眉道人
+https://vip.ffzy-play7.com/20221115/4803_1731be32/index.m3u8
+#EXTINF:-1 tvg-id="灵幻先生" tvg-name="灵幻先生" tvg-logo="" group-title="🎞电影频道",灵幻先生
+https://vip.ffzy-play7.com/20221115/4538_ddf6020e/index.m3u8
+#EXTINF:-1 tvg-id="山村老尸" tvg-name="山村老尸" tvg-logo="" group-title="🎞电影频道",山村老尸
+https://vip1.lz-cdn6.com/20220410/3294_8a846c32/index.m3u8
+#EXTINF:-1 tvg-id="僵尸" tvg-name="僵尸" tvg-logo="" group-title="🎞电影频道",僵尸
+https://v.cdnlz21.com/20240602/380_92fb746a/index.m3u8
+#EXTINF:-1 tvg-id="亮剑" tvg-name="亮剑" tvg-logo="" group-title="🎞电影频道",亮剑
+https://live.metshop.top/huya/30080238
+#EXTINF:-1 tvg-id="亮剑" tvg-name="亮剑" tvg-logo="" group-title="🎞电影频道",亮剑
+http://live.metshop.top/huya/30080238
+#EXTINF:-1 tvg-id="亮剑" tvg-name="亮剑" tvg-logo="" group-title="🎞电影频道",亮剑
+https://live.ottiptv.cc/huya/30080238
+#EXTINF:-1 tvg-id="亮剑" tvg-name="亮剑" tvg-logo="" group-title="🎞电影频道",亮剑
+https://vip.dytt-play.com/20250119/5_e4da3b7f/index.m3u8
+#EXTINF:-1 tvg-id="士兵突击" tvg-name="士兵突击" tvg-logo="" group-title="🎞电影频道",士兵突击
+http://live.iill.top/huya.php?id=11342430
+#EXTINF:-1 tvg-id="我的兄弟叫顺溜" tvg-name="我的兄弟叫顺溜" tvg-logo="" group-title="🎞电影频道",我的兄弟叫顺溜
+https://www.goodiptv.club/yy/1459331991
+#EXTINF:-1 tvg-id="二炮手" tvg-name="二炮手" tvg-logo="" group-title="🎞电影频道",二炮手
+http://iptv77.iptv66.eu.org:35455/yy/1354930964
+#EXTINF:-1 tvg-id="雪豹" tvg-name="雪豹" tvg-logo="" group-title="🎞电影频道",雪豹
+http://cfss.cc/cdn/huya/29580970.flv
+#EXTINF:-1 tvg-id="雪豹" tvg-name="雪豹" tvg-logo="" group-title="🎞电影频道",雪豹
+http://live.iill.top/huya.php?id=29580970
+#EXTINF:-1 tvg-id="地下交通站" tvg-name="地下交通站" tvg-logo="" group-title="🎞电影频道",地下交通站
+https://live.metshop.top/huya/11342433
+#EXTINF:-1 tvg-id="渗透" tvg-name="渗透" tvg-logo="" group-title="🎞电影频道",渗透
+https://vip1.lz-cdn1.com/20230331/20815_e8f84b21/index.m3u8
+#EXTINF:-1 tvg-id="伪装者" tvg-name="伪装者" tvg-logo="" group-title="🎞电影频道",伪装者
+https://live.ottiptv.cc/yy/1354936244
+#EXTINF:-1 tvg-id="风筝" tvg-name="风筝" tvg-logo="" group-title="🎞电影频道",风筝
+https://vip.lzcdn2.com/20220329/1086_c4647155/index.m3u8
+#EXTINF:-1 tvg-id="狂飙" tvg-name="狂飙" tvg-logo="" group-title="🎞电影频道",狂飙
+https://v1.cdnlz1.com/20230926/22313_4a5834f9/index.m3u8
+#EXTINF:-1 tvg-id="红楼梦" tvg-name="红楼梦" tvg-logo="" group-title="🎞电影频道",红楼梦
+https://live.ottiptv.cc/yy/1382741639
+#EXTINF:-1 tvg-id="射雕英雄传" tvg-name="射雕英雄传" tvg-logo="" group-title="🎞电影频道",射雕英雄传
+https://vip.lz-cdn3.com/20230510/18882_6f72981a/index.m3u8
+#EXTINF:-1 tvg-id="西游记" tvg-name="西游记" tvg-logo="" group-title="🎞电影频道",西游记
+http://173.208.234.146/live/vlxyj.m3u8
+#EXTINF:-1 tvg-id="西游记" tvg-name="西游记" tvg-logo="" group-title="🎞电影频道",西游记
+https://vip1.lz-cdn1.com/20220317/135_32c96af2/index.m3u8
+#EXTINF:-1 tvg-id="西游记" tvg-name="西游记" tvg-logo="" group-title="🎞电影频道",西游记
+https://vip.lzcdn2.com/20220331/1520_9483f961/index.m3u8
+#EXTINF:-1 tvg-id="西游记" tvg-name="西游记" tvg-logo="" group-title="🎞电影频道",西游记
+http://live.iill.top/huya.php?id=23735126
+#EXTINF:-1 tvg-id="西游记" tvg-name="西游记" tvg-logo="" group-title="🎞电影频道",西游记
+http://live.iill.top/huya.php?id=23728660
+#EXTINF:-1 tvg-id="天龙八部" tvg-name="天龙八部" tvg-logo="" group-title="🎞电影频道",天龙八部
+https://vip.lz-cdn3.com/20220921/13939_5a35c1b2/index.m3u8
+#EXTINF:-1 tvg-id="天龙八部" tvg-name="天龙八部" tvg-logo="" group-title="🎞电影频道",天龙八部
+https://vip.lz-cdn3.com/20230701/19981_def1964e/index.m3u8
+#EXTINF:-1 tvg-id="天龙八部" tvg-name="天龙八部" tvg-logo="" group-title="🎞电影频道",天龙八部
+https://vip1.lz-cdn1.com/20220405/1159_9259198d/index.m3u8
+#EXTINF:-1 tvg-id="天龙八部" tvg-name="天龙八部" tvg-logo="" group-title="🎞电影频道",天龙八部
+http://live.iill.top/huya.php?id=23903123
+#EXTINF:-1 tvg-id="封神榜" tvg-name="封神榜" tvg-logo="" group-title="🎞电影频道",封神榜
+http://live.iill.top/huya.php?id=23749096
+#EXTINF:-1 tvg-id="大唐双龙传" tvg-name="大唐双龙传" tvg-logo="" group-title="🎞电影频道",大唐双龙传
+https://live.metshop.top/huya/29465850
+#EXTINF:-1 tvg-id="大唐双龙传" tvg-name="大唐双龙传" tvg-logo="" group-title="🎞电影频道",大唐双龙传
+http://live.iill.top/huya.php?id=23728674
+#EXTINF:-1 tvg-id="少年包青天" tvg-name="少年包青天" tvg-logo="" group-title="🎞电影频道",少年包青天
+https://live.metshop.top/yy/38498680
+#EXTINF:-1 tvg-id="天下第一" tvg-name="天下第一" tvg-logo="" group-title="🎞电影频道",天下第一
+https://vip1.lz-cdn1.com/20220323/408_101433d1/index.m3u8
+#EXTINF:-1 tvg-id="天下第一" tvg-name="天下第一" tvg-logo="" group-title="🎞电影频道",天下第一
+https://vip.lzcdn2.com/20220517/6647_b9da84b2/index.m3u8
+#EXTINF:-1 tvg-id="仙剑奇侠传" tvg-name="仙剑奇侠传" tvg-logo="" group-title="🎞电影频道",仙剑奇侠传
+https://live.metshop.top/yy/1382749903
+#EXTINF:-1 tvg-id="仙剑奇侠传" tvg-name="仙剑奇侠传" tvg-logo="" group-title="🎞电影频道",仙剑奇侠传
+https://v.cdnlz12.com/20240220/11674_6ba90e47/index.m3u8
+#EXTINF:-1 tvg-id="甄嬛传" tvg-name="甄嬛传" tvg-logo="" group-title="🎞电影频道",甄嬛传
+https://vip.dytt-love.com/20250701/2664_daaaf136/index.m3u8
+#EXTINF:-1 tvg-id="知否知否应是绿肥红瘦" tvg-name="知否知否应是绿肥红瘦" tvg-logo="" group-title="🎞电影频道",知否知否应是绿肥红瘦
+https://live.ottiptv.cc/yy/1354936134
+#EXTINF:-1 tvg-id="芈月传" tvg-name="芈月传" tvg-logo="" group-title="🎞电影频道",芈月传
+https://www.goodiptv.club/huya/11352975
+#EXTINF:-1 tvg-id="雪中悍刀行" tvg-name="雪中悍刀行" tvg-logo="" group-title="🎞电影频道",雪中悍刀行
+https://www.goodiptv.club/yy/1460836818
+#EXTINF:-1 tvg-id="雪中悍刀行" tvg-name="雪中悍刀行" tvg-logo="" group-title="🎞电影频道",雪中悍刀行
+https://www.goodiptv.club/yy/59719179
+#EXTINF:-1 tvg-id="少年歌行" tvg-name="少年歌行" tvg-logo="" group-title="🎞电影频道",少年歌行
+https://live.ottiptv.cc/yy/29067083
+#EXTINF:-1 tvg-id="与凤行" tvg-name="与凤行" tvg-logo="" group-title="🎞电影频道",与凤行
+https://live.ottiptv.cc/huya/26355866
+#EXTINF:-1 tvg-id="亲爱的热爱的" tvg-name="亲爱的热爱的" tvg-logo="" group-title="🎞电影频道",亲爱的热爱的
+https://www.goodiptv.club/yy/1354932433
+#EXTINF:-1 tvg-id="情满四合院" tvg-name="情满四合院" tvg-logo="" group-title="🎞电影频道",情满四合院
+https://live.ottiptv.cc/yy/1382735541
+#EXTINF:-1 tvg-id="都挺好" tvg-name="都挺好" tvg-logo="" group-title="🎞电影频道",都挺好
+https://www.goodiptv.club/yy/1382736892
+#EXTINF:-1 tvg-id="我的前半生" tvg-name="我的前半生" tvg-logo="" group-title="🎞电影频道",我的前半生
+https://live.ottiptv.cc/yy/1382735564
+#EXTINF:-1 tvg-id="梦中的那片海" tvg-name="梦中的那片海" tvg-logo="" group-title="🎞电影频道",梦中的那片海
+https://live.ottiptv.cc/huya/26355765
+#EXTINF:-1 tvg-id="妙手仁心" tvg-name="妙手仁心" tvg-logo="" group-title="🎞电影频道",妙手仁心
+http://live.iill.top/huya.php?id=23829543
+#EXTINF:-1 tvg-id="法证先锋" tvg-name="法证先锋" tvg-logo="" group-title="🎞电影频道",法证先锋
+https://live.metshop.top/huya/23863804
+#EXTINF:-1 tvg-id="刑事侦缉档案" tvg-name="刑事侦缉档案" tvg-logo="" group-title="🎞电影频道",刑事侦缉档案
+https://live.metshop.top/huya/29465856
+#EXTINF:-1 tvg-id="刑事侦缉档案" tvg-name="刑事侦缉档案" tvg-logo="" group-title="🎞电影频道",刑事侦缉档案
+http://live.iill.top/huya.php?id=23734169
+#EXTINF:-1 tvg-id="读心神探" tvg-name="读心神探" tvg-logo="" group-title="🎞电影频道",读心神探
+https://www.goodiptv.club/yy/1382736875
+#EXTINF:-1 tvg-id="夏洛特烦恼" tvg-name="夏洛特烦恼" tvg-logo="" group-title="🎞电影频道",夏洛特烦恼
+https://live.ottiptv.cc/yy/1354936201
+#EXTINF:-1 tvg-id="人在囧途" tvg-name="人在囧途" tvg-logo="" group-title="🎞电影频道",人在囧途
+http://jsmov2.a.yximgs.com/bs3/video-hls/5239093847755471351_hlsb.m3u8
+#EXTINF:-1 tvg-id="人在囧途" tvg-name="人在囧途" tvg-logo="" group-title="🎞电影频道",人在囧途
+https://vip.ffzy-play7.com/20230112/11082_fde1a94d/index.m3u8
+#EXTINF:-1 tvg-id="人在囧途" tvg-name="人在囧途" tvg-logo="" group-title="🎞电影频道",人在囧途
+https://vip.ffzy-online.com/20230122/54089_b5925cb9/index.m3u8
+#EXTINF:-1 tvg-id="人在囧途" tvg-name="人在囧途" tvg-logo="" group-title="🎞电影频道",人在囧途
+https://vip.ffzy-play.com/20221018/1953_2d6ba500/index.m3u8
+#EXTINF:-1 tvg-id="战狼" tvg-name="战狼" tvg-logo="" group-title="🎞电影频道",战狼
+https://www.goodiptv.club/yy/1354784284
+#EXTINF:-1 tvg-id="战狼" tvg-name="战狼" tvg-logo="" group-title="🎞电影频道",战狼
+https://www.goodiptv.club/yy/1463088777
+#EXTINF:-1 tvg-id="战狼" tvg-name="战狼" tvg-logo="" group-title="🎞电影频道",战狼
+https://live.ottiptv.cc/yy/37999586
+#EXTINF:-1 tvg-id="战狼" tvg-name="战狼" tvg-logo="" group-title="🎞电影频道",战狼
+https://vip1.lz-cdn6.com/20220810/21436_c7345def/index.m3u8
+#EXTINF:-1 tvg-id="湄公河行动" tvg-name="湄公河行动" tvg-logo="" group-title="🎞电影频道",湄公河行动
+https://vip.lzcdn2.com/20220429/5040_a393b200/index.m3u8
+#EXTINF:-1 tvg-id="怒火·重案" tvg-name="怒火·重案" tvg-logo="" group-title="🎞电影频道",怒火·重案
+https://vip1.lz-cdn1.com/20220317/98_cdc717d9/index.m3u8
+#EXTINF:-1 tvg-id="流浪地球" tvg-name="流浪地球" tvg-logo="" group-title="🎞电影频道",流浪地球
+https://vip.lz-cdn3.com/20230123/17299_f6bfe0ab/1800k/hls/mixed.m3u8
+#EXTINF:-1 tvg-id="速度与激情" tvg-name="速度与激情" tvg-logo="" group-title="🎞电影频道",速度与激情
+https://vip.lz-cdn3.com/20220902/12521_3a44611e/index.m3u8
+#EXTINF:-1 tvg-id="速度与激情" tvg-name="速度与激情" tvg-logo="" group-title="🎞电影频道",速度与激情
+https://vip.lz-cdn3.com/20230609/19446_bd6c3340/index.m3u8
+#EXTINF:-1 tvg-id="速度与激情" tvg-name="速度与激情" tvg-logo="" group-title="🎞电影频道",速度与激情
+https://vip1.lz-cdn1.com/20220524/6644_bf29b55d/index.m3u8
+#EXTINF:-1 tvg-id="速度与激情" tvg-name="速度与激情" tvg-logo="" group-title="🎞电影频道",速度与激情
+https://vip.lzcdn2.com/20220323/287_d6b697b6/index.m3u8
+#EXTINF:-1 tvg-id="速度与激情" tvg-name="速度与激情" tvg-logo="" group-title="🎞电影频道",速度与激情
+https://vip.lzcdn2.com/20220323/290_730f3ba8/index.m3u8
+#EXTINF:-1 tvg-id="敢死队" tvg-name="敢死队" tvg-logo="" group-title="🎞电影频道",敢死队
+https://vip1.lz-cdn7.com/20230119/13608_763ec509/index.m3u8
+#EXTINF:-1 tvg-id="敢死队" tvg-name="敢死队" tvg-logo="" group-title="🎞电影频道",敢死队
+https://v.cdnlz12.com/20231014/10553_2ce187a0/index.m3u8
+#EXTINF:-1 tvg-id="敢死队" tvg-name="敢死队" tvg-logo="" group-title="🎞电影频道",敢死队
+https://vip1.lz-cdn.com/20220810/27936_678848b1/index.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/419f7dddce084932bbe3e6df38b4f990/1200.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://www.goodiptv.club/huya/29468771
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://www.goodiptv.club/douyu/12158384
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://www.goodiptv.club/douyu/12016456
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://www.goodiptv.club/huya/613606
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://v.cdnlz3.com/20240117/22812_4d1b36bc/index.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://vip1.lz-cdn.com/20220917/33094_370b7527/index.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://vip1.lz-cdn1.com/20220524/6692_12cf87d7/index.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://v.cdnlz3.com/20240116/22795_86816c51/index.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="007" tvg-logo="" group-title="🎞电影频道",007
+https://v.cdnlz2.com/20240125/28238_718318af/index.m3u8
+#EXTINF:-1 tvg-id="复仇者联盟" tvg-name="复仇者联盟" tvg-logo="" group-title="🎞电影频道",复仇者联盟
+https://live.ottiptv.cc/yy/1354936167
+#EXTINF:-1 tvg-id="复仇者联盟" tvg-name="复仇者联盟" tvg-logo="" group-title="🎞电影频道",复仇者联盟
+https://v.cdnlz17.com/20240207/110242_80187faa/index.m3u8
+#EXTINF:-1 tvg-id="变形金刚" tvg-name="变形金刚" tvg-logo="" group-title="🎞电影频道",变形金刚
+https://live.ottiptv.cc/yy/1382736803
+#EXTINF:-1 tvg-id="变形金刚" tvg-name="变形金刚" tvg-logo="" group-title="🎞电影频道",变形金刚
+https://live.metshop.top/huya/21059596
+#EXTINF:-1 tvg-id="变形金刚" tvg-name="变形金刚" tvg-logo="" group-title="🎞电影频道",变形金刚
+https://vip1.lz-cdn1.com/20230711/21189_103e409b/index.m3u8
+#EXTINF:-1 tvg-id="哥斯拉大战金刚" tvg-name="哥斯拉大战金刚" tvg-logo="" group-title="🎞电影频道",哥斯拉大战金刚
+https://v.cdnlz12.com/20240514/14243_2be9da0e/index.m3u8
+#EXTINF:-1 tvg-id="哥斯拉大战金刚" tvg-name="哥斯拉大战金刚" tvg-logo="" group-title="🎞电影频道",哥斯拉大战金刚
+https://vip1.lz-cdn10.com/20220417/1420_3183334e/index.m3u8
+#EXTINF:-1 tvg-id="明日边缘" tvg-name="明日边缘" tvg-logo="" group-title="🎞电影频道",明日边缘
+https://www.goodiptv.club/yy/1382736835
+#EXTINF:-1 tvg-id="明日边缘" tvg-name="明日边缘" tvg-logo="" group-title="🎞电影频道",明日边缘
+https://live.ottiptv.cc/yy/1382736835
+#EXTINF:-1 tvg-id="毒液：致命守护者" tvg-name="毒液：致命守护者" tvg-logo="" group-title="🎞电影频道",毒液：致命守护者
+https://www.goodiptv.club/yy/1382745095
+#EXTINF:-1 tvg-id="云南虫谷" tvg-name="云南虫谷" tvg-logo="" group-title="🎞电影频道",云南虫谷
+https://live.metshop.top/huya/11352898
+#EXTINF:-1 tvg-id="云南虫谷" tvg-name="云南虫谷" tvg-logo="" group-title="🎞电影频道",云南虫谷
+http://live.iill.top/huya.php?id=11352898
+#EXTINF:-1 tvg-id="龙岭迷窟" tvg-name="龙岭迷窟" tvg-logo="" group-title="🎞电影频道",龙岭迷窟
+https://vip.lz-cdn3.com/20220719/9632_80d62956/index.m3u8
+#EXTINF:-1 tvg-id="龙岭迷窟" tvg-name="龙岭迷窟" tvg-logo="" group-title="🎞电影频道",龙岭迷窟
+http://live.iill.top/huya.php?id=29465863
+#EXTINF:-1 tvg-id="怒晴湘西" tvg-name="怒晴湘西" tvg-logo="" group-title="🎞电影频道",怒晴湘西
+https://vip.lz-cdn3.com/20220928/14273_bafe7c71/index.m3u8
+#EXTINF:-1 tvg-id="怒晴湘西" tvg-name="怒晴湘西" tvg-logo="" group-title="🎞电影频道",怒晴湘西
+http://live.iill.top/huya.php?id=11602075
+#EXTINF:-1 tvg-id="古装剧" tvg-name="古装剧" tvg-logo="" group-title="🎞电影频道",古装剧
+https://live.ottiptv.cc/yy/1356158015
+#EXTINF:-1 tvg-id="古装剧" tvg-name="古装剧" tvg-logo="" group-title="🎞电影频道",古装剧
+https://www.goodiptv.club/yy/67857780
+#EXTINF:-1 tvg-id="武侠剧" tvg-name="武侠剧" tvg-logo="" group-title="🎞电影频道",武侠剧
+https://www.goodiptv.club/douyu/9285904
+#EXTINF:-1 tvg-id="历史剧" tvg-name="历史剧" tvg-logo="" group-title="🎞电影频道",历史剧
+https://www.goodiptv.club/yy/1353283667
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://36.44.75.221:5557/rtp/239.111.205.171:5140
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://36.44.75.221:5557/rtp/239.109.205.50:8336
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://171.127.180.196:8083/rtp/226.0.2.81:8560
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://121.29.91.239:7077/rtp/239.253.93.227:6405
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://27.12.81.203:4022/rtp/225.0.4.235:7980
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://27.8.238.231:8008/rtp/225.0.4.235:7980
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://60.223.72.48:8001/rtp/226.0.2.81:8560
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://27.11.105.184:8008/rtp/225.0.4.235:7980
+#EXTINF:-1 tvg-id="都市剧" tvg-name="都市剧" tvg-logo="" group-title="🎞电影频道",都市剧
+http://49.79.129.208:6666/rtp/239.49.8.180:6000
+#EXTINF:-1 tvg-id="悬疑剧" tvg-name="悬疑剧" tvg-logo="" group-title="🎞电影频道",悬疑剧
+https://live.ottiptv.cc/yy/1353413683
+#EXTINF:-1 tvg-id="谍战剧" tvg-name="谍战剧" tvg-logo="" group-title="🎞电影频道",谍战剧
+http://113.95.137.190:30001/rtp/239.77.1.83:5146
+#EXTINF:-1 tvg-id="谍战剧" tvg-name="谍战剧" tvg-logo="" group-title="🎞电影频道",谍战剧
+http://113.95.137.190:30001/rtp/239.77.0.99:5146
+#EXTINF:-1 tvg-id="谍战剧" tvg-name="谍战剧" tvg-logo="" group-title="🎞电影频道",谍战剧
+http://221.15.3.77:4000/rtp/225.1.4.185:1240
+#EXTINF:-1 tvg-id="谍战剧" tvg-name="谍战剧" tvg-logo="" group-title="🎞电影频道",谍战剧
+http://113.103.52.218:8686/rtp/239.77.1.83:5146
+#EXTINF:-1 tvg-id="谍战剧" tvg-name="谍战剧" tvg-logo="" group-title="🎞电影频道",谍战剧
+http://113.103.52.218:8686/rtp/239.77.0.99:5146
+#EXTINF:-1 tvg-id="军旅剧" tvg-name="军旅剧" tvg-logo="" group-title="🎞电影频道",军旅剧
+https://live.ottiptv.cc/yy/1356306672
+#EXTINF:-1 tvg-id="抗战剧" tvg-name="抗战剧" tvg-logo="" group-title="🎞电影频道",抗战剧
+http://175.0.72.200:9999/tsfile/live/1109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="奇幻片" tvg-name="奇幻片" tvg-logo="" group-title="🎞电影频道",奇幻片
+https://live.metshop.top/huya/16149609
+#EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" tvg-logo="" group-title="🎞电影频道",猫和老鼠
+http://live.iill.top/huya.php?id=11352879
+#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="" group-title="🎞电影频道",海绵宝宝
+https://live.metshop.top/douyu/3949681
+#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="" group-title="🎞电影频道",海绵宝宝
+https://www.goodiptv.club/douyu/3949681
+#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="" group-title="🎞电影频道",海绵宝宝
+https://www.goodiptv.club/huya/11352919
+#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="" group-title="🎞电影频道",海绵宝宝
+https://www.goodiptv.club/douyu/11922297
+#EXTINF:-1 tvg-id="哆啦A梦" tvg-name="哆啦A梦" tvg-logo="" group-title="🎞电影频道",哆啦A梦
+http://cfss.cc/cdn/huya/11601963.flv
+#EXTINF:-1 tvg-id="哆啦A梦" tvg-name="哆啦A梦" tvg-logo="" group-title="🎞电影频道",哆啦A梦
+http://live.iill.top/huya.php?id=11601963
+#EXTINF:-1 tvg-id="哆啦A梦" tvg-name="哆啦A梦" tvg-logo="" group-title="🎞电影频道",哆啦A梦
+https://live.iill.top/huya/11601963
+#EXTINF:-1 tvg-id="樱桃小丸子" tvg-name="樱桃小丸子" tvg-logo="" group-title="🎞电影频道",樱桃小丸子
+http://120.220.76.91:2003/huya.php?id=11342394
+#EXTINF:-1 tvg-id="金刚葫芦娃" tvg-name="金刚葫芦娃" tvg-logo="" group-title="🎞电影频道",金刚葫芦娃
+https://www.goodiptv.club/yy/1353323999
+#EXTINF:-1 tvg-id="火影忍者" tvg-name="火影忍者" tvg-logo="" group-title="🎞电影频道",火影忍者
+http://live.iill.top/douyu.php?id=1997723
+#EXTINF:-1 tvg-id="不良人" tvg-name="不良人" tvg-logo="" group-title="🎞电影频道",不良人
+https://vip1.lz-cdn10.com/20220728/2111_b018e7b3/index.m3u8
+#EXTINF:-1 tvg-id="王者荣耀" tvg-name="王者荣耀" tvg-logo="" group-title="🎞电影频道",王者荣耀
+https://live.iill.top/douyu/1984839
+#EXTINF:-1 tvg-id="王者荣耀" tvg-name="王者荣耀" tvg-logo="" group-title="🎞电影频道",王者荣耀
+https://live.iill.top/huya/660002
+#EXTINF:-1 tvg-id="和平精英" tvg-name="和平精英" tvg-logo="" group-title="🎞电影频道",和平精英
+https://live.iill.top/douyu/999
+#EXTINF:-1 tvg-id="英雄联盟" tvg-name="英雄联盟" tvg-logo="" group-title="🎞电影频道",英雄联盟
+https://v.cdnlz3.com/20240119/22844_d16c67c5/index.m3u8
+#EXTINF:-1 tvg-id="DOTA" tvg-name="DOTA" tvg-logo="" group-title="🎞电影频道",DOTA
+https://live.iill.top/douyu/3811559
+#EXTINF:-1 tvg-id="FIFA" tvg-name="FIFA" tvg-logo="" group-title="🎞电影频道",FIFA
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="穿越火线" tvg-name="穿越火线" tvg-logo="" group-title="🎞电影频道",穿越火线
+https://vip1.lz-cdn1.com/20221031/18004_423ec363/index.m3u8
+#EXTINF:-1 tvg-id="穿越火线" tvg-name="穿越火线" tvg-logo="" group-title="🎞电影频道",穿越火线
+https://live.iill.top/huya/660102
+#EXTINF:-1 tvg-id="逆战" tvg-name="逆战" tvg-logo="" group-title="🎞电影频道",逆战
+https://vip.lz-cdn3.com/20230113/17066_4ff38cb1/index.m3u8
+#EXTINF:-1 tvg-id="CS" tvg-name="CS" tvg-logo="" group-title="🎞电影频道",CS
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="CS" tvg-name="CS" tvg-logo="" group-title="🎞电影频道",CS
+https://www.goodiptv.club/douyu/12016476
+#EXTINF:-1 tvg-id="CS" tvg-name="CS" tvg-logo="" group-title="🎞电影频道",CS
+https://github.community/"
+#EXTINF:-1 tvg-id="CS" tvg-name="CS" tvg-logo="" group-title="🎞电影频道",CS
+https://support.github.com?tags=dotcom-footer"
+#EXTINF:-1 tvg-id="JJ斗地主" tvg-name="JJ斗地主" tvg-logo="" group-title="🎞电影频道",JJ斗地主
+http://live.iill.top/bilibili.php?id=22021983
+#EXTINF:-1 tvg-id="JJ斗地主" tvg-name="JJ斗地主" tvg-logo="" group-title="🎞电影频道",JJ斗地主
+http://live.iill.top/douyu.php?id=488743
+#EXTINF:-1 tvg-id="第五人格" tvg-name="第五人格" tvg-logo="" group-title="🎞电影频道",第五人格
+https://live.iill.top/douyu/3226194
+#EXTINF:-1 tvg-id="绝地求生" tvg-name="绝地求生" tvg-logo="" group-title="🎞电影频道",绝地求生
+https://live.iill.top/douyu/100
+#EXTINF:-1 tvg-id="无畏契约" tvg-name="无畏契约" tvg-logo="" group-title="🎞电影频道",无畏契约
+https://live.iill.top/bilibili/22908869
+#EXTINF:-1 tvg-id="金铲铲之战" tvg-name="金铲铲之战" tvg-logo="" group-title="🎞电影频道",金铲铲之战
+https://live.iill.top/huya/660579
+#EXTINF:-1 tvg-id="梦幻西游" tvg-name="梦幻西游" tvg-logo="" group-title="🎞电影频道",梦幻西游
+https://cdn-3.ttvb.eu.org/huya/9163712
+#EXTINF:-1 tvg-id="跑跑卡丁车" tvg-name="跑跑卡丁车" tvg-logo="" group-title="🎞电影频道",跑跑卡丁车
+https://live.iill.top/douyu/6672862
+#EXTINF:-1 tvg-id="我的世界" tvg-name="我的世界" tvg-logo="" group-title="🎞电影频道",我的世界
+https://cdn-3.ttvb.eu.org/douyu/738878
+#EXTINF:-1 tvg-id="永劫无间" tvg-name="永劫无间" tvg-logo="" group-title="🎞电影频道",永劫无间
+https://live.iill.top/huya/660115
+#EXTINF:-1 tvg-id="原神" tvg-name="原神" tvg-logo="" group-title="🎞电影频道",原神
+https://cdn-3.ttvb.eu.org/douyu/10853239
+#EXTINF:-1 tvg-id="云顶之弈" tvg-name="云顶之弈" tvg-logo="" group-title="🎞电影频道",云顶之弈
+https://live.iill.top/douyu/522423
+#EXTINF:-1 tvg-id="街霸" tvg-name="街霸" tvg-logo="" group-title="🎞电影频道",街霸
+https://cdn-3.ttvb.eu.org/huya/11437
+#EXTINF:-1 tvg-id="手游" tvg-name="手游" tvg-logo="" group-title="🎞电影频道",手游
+https://live.iill.top/douyu/9223245
+#EXTINF:-1 tvg-id="手游" tvg-name="手游" tvg-logo="" group-title="🎞电影频道",手游
+http://live.iill.top/douyu.php?id=5040227
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://goodiptv.club/douyu/4105989
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/4105989
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/85894
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/4246519
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/747764
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/7623292
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://goodiptv.club/douyu/5908256
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/6003761
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://www.goodiptv.club/douyu/7517784
+#EXTINF:-1 tvg-id="斗鱼" tvg-name="斗鱼" tvg-logo="" group-title="🎞电影频道",斗鱼
+https://live.metshop.top/douyu/6648727
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/23740156
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/21059599
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/11602081
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/11601968
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/11352960
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/30375709
+#EXTINF:-1 tvg-id="虎牙" tvg-name="虎牙" tvg-logo="" group-title="🎞电影频道",虎牙
+https://www.goodiptv.club/huya/880101
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+https://p6-dy.byteimg.com/origin/pgc-image/bebfddceee5c40f495882785675174cf
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+https://live.metshop.top/huya/11342386
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+https://live.ottiptv.cc/yy/1354888751
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+http://38.75.136.137:98/gslb/dsdqpub/lbcl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+http://173.208.234.146/live/vlcl.m3u8
+#EXTINF:-1 tvg-id="成龙" tvg-name="成龙" tvg-logo="" group-title="🎞电影频道",成龙
+http://107.150.60.122/live/lbcl.m3u8
+#EXTINF:-1 tvg-id="陈建斌" tvg-name="陈建斌" tvg-logo="" group-title="🎞电影频道",陈建斌
+https://goodiptv.club/douyu/12811995
+#EXTINF:-1 tvg-id="陈小春" tvg-name="陈小春" tvg-logo="" group-title="🎞电影频道",陈小春
+http://vdown.kuwo.cn:80/resource//t1/10/0acd932239d041b58bba421b7c77fb38.mp4
+#EXTINF:-1 tvg-id="古天乐" tvg-name="古天乐" tvg-logo="" group-title="🎞电影频道",古天乐
+https://live.metshop.top/huya/29982675
+#EXTINF:-1 tvg-id="古天乐" tvg-name="古天乐" tvg-logo="" group-title="🎞电影频道",古天乐
+http://live.iill.top/huya.php?id=29982675
+#EXTINF:-1 tvg-id="胡歌" tvg-name="胡歌" tvg-logo="" group-title="🎞电影频道",胡歌
+https://www.goodiptv.club/yy/29067083
+#EXTINF:-1 tvg-id="胡歌" tvg-name="胡歌" tvg-logo="" group-title="🎞电影频道",胡歌
+https://www.goodiptv.club/yy/1354555195
+#EXTINF:-1 tvg-id="胡歌" tvg-name="胡歌" tvg-logo="" group-title="🎞电影频道",胡歌
+https://www.goodiptv.club/douyu/5448413
+#EXTINF:-1 tvg-id="黄渤" tvg-name="黄渤" tvg-logo="" group-title="🎞电影频道",黄渤
+http://live.iill.top/huya.php?id=11352876
+#EXTINF:-1 tvg-id="黎明" tvg-name="黎明" tvg-logo="" group-title="🎞电影频道",黎明
+https://vip.lzcdn2.com/20220331/1579_51a17756/index.m3u8
+#EXTINF:-1 tvg-id="黎明" tvg-name="黎明" tvg-logo="" group-title="🎞电影频道",黎明
+https://vip1.lz-cdn8.com/20220823/22714_ed249f83/index.m3u8
+#EXTINF:-1 tvg-id="黎明" tvg-name="黎明" tvg-logo="" group-title="🎞电影频道",黎明
+https://vip1.lz-cdn1.com/20220510/5197_8a1e24de/index.m3u8
+#EXTINF:-1 tvg-id="黎明" tvg-name="黎明" tvg-logo="" group-title="🎞电影频道",黎明
+https://v.cdnlz4.com/20230904/25988_fa498b4d/index.m3u8
+#EXTINF:-1 tvg-id="黎明" tvg-name="黎明" tvg-logo="" group-title="🎞电影频道",黎明
+https://vip1.lz-cdn1.com/20220326/571_7baf0405/index.m3u8
+#EXTINF:-1 tvg-id="李连杰" tvg-name="李连杰" tvg-logo="" group-title="🎞电影频道",李连杰
+https://live.ottiptv.cc/yy/74613175
+#EXTINF:-1 tvg-id="李连杰" tvg-name="李连杰" tvg-logo="" group-title="🎞电影频道",李连杰
+https://live.ottiptv.cc/yy/1382736873
+#EXTINF:-1 tvg-id="李连杰" tvg-name="李连杰" tvg-logo="" group-title="🎞电影频道",李连杰
+https://live.metshop.top/huya/11342390
+#EXTINF:-1 tvg-id="李连杰" tvg-name="李连杰" tvg-logo="" group-title="🎞电影频道",李连杰
+https://www.goodiptv.club/huya/11342390
+#EXTINF:-1 tvg-id="李连杰" tvg-name="李连杰" tvg-logo="" group-title="🎞电影频道",李连杰
+http://live.iill.top/huya.php?id=11342390
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+https://live.ottiptv.cc/yy/1351505899
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+https://live.metshop.top/huya/11342421
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+https://live.ottiptv.cc/yy/1354932444
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+https://live.ottiptv.cc/yy/34229877
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+http://38.75.136.137:98/gslb/dsdqpub/lblzy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="林正英" tvg-name="林正英" tvg-logo="" group-title="🎞电影频道",林正英
+http://107.150.60.122/live/lblzy.m3u8
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://live.metshop.top/huya/11342424?cdn=alicdn
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://vdown.kuwo.cn:80/resource//t1/40/0358d40a055f45cdb08a5934aba8e5b4.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://vdown.kuwo.cn:80/resource//t4/43/20/X3ovpnEx48g.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://vdown1.kuwo.cn:80/resource/t1/43/v020040b0000bfba768858lv9n93b3eg.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://vdown.kuwo.cn:80/resource/t4/88/12/mpmL9tvqEhw.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+https://live.metshop.top/huya/11342424
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://song.mvbox.cn/mv/07/90500607-7.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://song.mvbox.cn/mv/27/90512227-6.mp4
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://173.208.234.146/live/vlldh.m3u8
+#EXTINF:-1 tvg-id="刘德华" tvg-name="刘德华" tvg-logo="" group-title="🎞电影频道",刘德华
+http://song.mvbox.cn/mv/55/90504955-7.mp4
+#EXTINF:-1 tvg-id="刘亦菲" tvg-name="刘亦菲" tvg-logo="" group-title="🎞电影频道",刘亦菲
+https://www.goodiptv.club/huya/30557619
+#EXTINF:-1 tvg-id="陆毅" tvg-name="陆毅" tvg-logo="" group-title="🎞电影频道",陆毅
+http://115.195.166.33:1234/967473062
+#EXTINF:-1 tvg-id="宁静" tvg-name="宁静" tvg-logo="" group-title="🎞电影频道",宁静
+https://vip.lzcdn2.com/20220410/2944_b76c70ca/index.m3u8
+#EXTINF:-1 tvg-id="邱淑贞" tvg-name="邱淑贞" tvg-logo="" group-title="🎞电影频道",邱淑贞
+https://live.metshop.top/huya/11352949
+#EXTINF:-1 tvg-id="沈腾" tvg-name="沈腾" tvg-logo="" group-title="🎞电影频道",沈腾
+https://live.metshop.top/huya/11601968
+#EXTINF:-1 tvg-id="沈腾" tvg-name="沈腾" tvg-logo="" group-title="🎞电影频道",沈腾
+http://live.iill.top/huya.php?id=11601968
+#EXTINF:-1 tvg-id="孙红雷" tvg-name="孙红雷" tvg-logo="" group-title="🎞电影频道",孙红雷
+https://www.goodiptv.club/yy/1351059494
+#EXTINF:-1 tvg-id="王晶" tvg-name="王晶" tvg-logo="" group-title="🎞电影频道",王晶
+https://live.metshop.top/huya/11602058
+#EXTINF:-1 tvg-id="王晶" tvg-name="王晶" tvg-logo="" group-title="🎞电影频道",王晶
+http://live.iill.top/huya.php?id=11602058
+#EXTINF:-1 tvg-id="徐克" tvg-name="徐克" tvg-logo="" group-title="🎞电影频道",徐克
+https://live.metshop.top/huya/11352909
+#EXTINF:-1 tvg-id="徐峥" tvg-name="徐峥" tvg-logo="" group-title="🎞电影频道",徐峥
+http://www.goodiptv.club/huya/11352876
+#EXTINF:-1 tvg-id="许冠英" tvg-name="许冠英" tvg-logo="" group-title="🎞电影频道",许冠英
+https://live.metshop.top/huya/11601972
+#EXTINF:-1 tvg-id="张学友" tvg-name="张学友" tvg-logo="" group-title="🎞电影频道",张学友
+http://song.mvbox.cn/mv/09/90503009-8.mp4
+#EXTINF:-1 tvg-id="张学友" tvg-name="张学友" tvg-logo="" group-title="🎞电影频道",张学友
+http://song.mvbox.cn/mv/15/90501915-7.mp4
+#EXTINF:-1 tvg-id="赵本山" tvg-name="赵本山" tvg-logo="" group-title="🎞电影频道",赵本山
+https://live.ottiptv.cc/yy/32160832
+#EXTINF:-1 tvg-id="赵本山" tvg-name="赵本山" tvg-logo="" group-title="🎞电影频道",赵本山
+https://live.ottiptv.cc/yy/1382683959
+#EXTINF:-1 tvg-id="周润发" tvg-name="周润发" tvg-logo="" group-title="🎞电影频道",周润发
+https://live.metshop.top/huya/11342387
+#EXTINF:-1 tvg-id="周润发" tvg-name="周润发" tvg-logo="" group-title="🎞电影频道",周润发
+http://107.150.60.122/live/lbzrf.m3u8
+#EXTINF:-1 tvg-id="周润发" tvg-name="周润发" tvg-logo="" group-title="🎞电影频道",周润发
+http://38.75.136.137:98/gslb/dsdqpub/lbzrf.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="周润发" tvg-name="周润发" tvg-logo="" group-title="🎞电影频道",周润发
+http://74.91.26.218:82/live/vlzrf.m3u8
+#EXTINF:-1 tvg-id="周星驰" tvg-name="周星驰" tvg-logo="" group-title="🎞电影频道",周星驰
+https://live.metshop.top/huya/11342412
+#EXTINF:-1 tvg-id="周星驰" tvg-name="周星驰" tvg-logo="" group-title="🎞电影频道",周星驰
+http://173.208.234.146/live/vlzxc.m3u8
