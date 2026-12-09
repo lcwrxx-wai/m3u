@@ -13,6 +13,32 @@ https://cdn.qd.je/163189/tvbd
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="" group-title="🇭🇰香港",TVB1
 https://cdn.qd.je/163189/tvb1
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://qingyi.7766.org:7003/0.ts
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://qingyi.7766.org:7003/1.ts
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://124.244.129.167:7003/0.ts
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://124.244.129.167:7003/1.ts
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://lzzlj.xyys.site/simple-play1.php?mode=play;id=b8efa23b529264b8040949465f04898e;token=s95yF93zdQagdsZXDU4Fghj7vPQPj1VC;machineid=28407d92f498ead1;userip=112.132.215.14;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+P2p://135.148.104.228:19806/41077deb435e46bfa7f7ffbfd352f254
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+mitv://135.148.104.228:19806/41077deb435e46bfa7f7ffbfd352f254
+#EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="🇭🇰香港",now爆谷
+http://qingyi.7766.org:7007/0.ts#http://qingyi.7766.org:7007/1.ts#http://124.244.129.167:7007/0.ts#http://124.244.129.167:7007/1.ts
+#EXTINF:-1 tvg-id="now星影" tvg-name="now星影" tvg-logo="" group-title="🇭🇰香港",now星影
+http://qingyi.7766.org:7003/0.ts#http://qingyi.7766.org:7003/1.ts#http://124.244.129.167:7003/0.ts#http://124.244.129.167:7003/1.ts
+#EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="综合",now爆谷
+http://qingyi.7766.org:7007/0.ts
+#EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="综合",now爆谷
+http://qingyi.7766.org:7007/1.ts
+#EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="综合",now爆谷
+http://124.244.129.167:7007/0.ts
+#EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="综合",now爆谷
+http://124.244.129.167:7007/1.ts
 #EXTINF:-1 tvg-id="HBO HD" tvg-name="HBO HD" tvg-logo="" group-title="哈港台",HBO HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="" group-title="哈港台",HBO Signature
