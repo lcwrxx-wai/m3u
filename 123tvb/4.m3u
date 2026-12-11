@@ -1,0 +1,144 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="翡翠台(多音轨)" tvg-name="翡翠台(多音轨)" tvg-logo="" group-title="港澳",翡翠台(多音轨)
+vstc://6000
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="" group-title="港澳",明珠台
+vstc://6001
+#EXTINF:-1 tvg-id="VIU TV(多音轨)" tvg-name="VIU TV(多音轨)" tvg-logo="" group-title="港澳",VIU TV(多音轨)
+vstc://6002
+#EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="" group-title="港澳",RHK 31
+vstc://6003
+#EXTINF:-1 tvg-id="RHK 32" tvg-name="RHK 32" tvg-logo="" group-title="港澳",RHK 32
+vstc://6004
+#EXTINF:-1 tvg-id="ViuTV six(多音轨)" tvg-name="ViuTV six(多音轨)" tvg-logo="" group-title="港澳",ViuTV six(多音轨)
+vstc://6005
+#EXTINF:-1 tvg-id="TVB PLUS(多音轨)" tvg-name="TVB PLUS(多音轨)" tvg-logo="" group-title="港澳",TVB PLUS(多音轨)
+vstc://6006
+#EXTINF:-1 tvg-id="HOY TV76" tvg-name="HOY TV76" tvg-logo="" group-title="港澳",HOY TV76
+vstc://6007
+#EXTINF:-1 tvg-id="HOY TV77(多音轨)" tvg-name="HOY TV77(多音轨)" tvg-logo="" group-title="港澳",HOY TV77(多音轨)
+vstc://6008
+#EXTINF:-1 tvg-id="HOY TV78(多音轨)" tvg-name="HOY TV78(多音轨)" tvg-logo="" group-title="港澳",HOY TV78(多音轨)
+vstc://6009
+#EXTINF:-1 tvg-id="澳門蓮花HD" tvg-name="澳門蓮花HD" tvg-logo="" group-title="港澳",澳門蓮花HD
+vstc://6530
+#EXTINF:-1 tvg-id="澳視澳門HD" tvg-name="澳視澳門HD" tvg-logo="" group-title="港澳",澳視澳門HD
+vstc://6743
+#EXTINF:-1 tvg-id="澳視葡文HD" tvg-name="澳視葡文HD" tvg-logo="" group-title="港澳",澳視葡文HD
+vstc://6744
+#EXTINF:-1 tvg-id="澳門體育HD" tvg-name="澳門體育HD" tvg-logo="" group-title="港澳",澳門體育HD
+vstc://6326
+#EXTINF:-1 tvg-id="澳門資訊HD" tvg-name="澳門資訊HD" tvg-logo="" group-title="港澳",澳門資訊HD
+vstc://6745
+#EXTINF:-1 tvg-id="澳門綜藝HD" tvg-name="澳門綜藝HD" tvg-logo="" group-title="港澳",澳門綜藝HD
+vstc://6746
+#EXTINF:-1 tvg-id="澳門-Macau" tvg-name="澳門-Macau" tvg-logo="" group-title="港澳",澳門-Macau
+vstc://6747
+#EXTINF:-1 tvg-id="翡翠台(澳洲時區)" tvg-name="翡翠台(澳洲時區)" tvg-logo="" group-title="港澳",翡翠台(澳洲時區)
+vstc://6399
+#EXTINF:-1 tvg-id="翡翠台(英國時區)" tvg-name="翡翠台(英國時區)" tvg-logo="" group-title="港澳",翡翠台(英國時區)
+vstc://6400
+#EXTINF:-1 tvg-id="TVB 生活台(多音轨)" tvg-name="TVB 生活台(多音轨)" tvg-logo="" group-title="港澳",TVB 生活台(多音轨)
+vstc://6397
+#EXTINF:-1 tvg-id="TVB 功夫台(多音轨)" tvg-name="TVB 功夫台(多音轨)" tvg-logo="" group-title="港澳",TVB 功夫台(多音轨)
+vstc://6394
+#EXTINF:-1 tvg-id="TVB 星河台(多音轨)" tvg-name="TVB 星河台(多音轨)" tvg-logo="" group-title="港澳",TVB 星河台(多音轨)
+vstc://6379
+#EXTINF:-1 tvg-id="TVB 18 台" tvg-name="TVB 18 台" tvg-logo="" group-title="港澳",TVB 18 台
+vstc://6378
+#EXTINF:-1 tvg-id="有線 18 台" tvg-name="有線 18 台" tvg-logo="" group-title="港澳",有線 18 台
+vstc://6396
+#EXTINF:-1 tvg-id="TVB 88 台(多音轨)" tvg-name="TVB 88 台(多音轨)" tvg-logo="" group-title="港澳",TVB 88 台(多音轨)
+vstc://6398
+#EXTINF:-1 tvg-id="Popc" tvg-name="Popc" tvg-logo="" group-title="港澳",Popc
+vstc://6010
+#EXTINF:-1 tvg-id="無線新聞台(多音轨)" tvg-name="無線新聞台(多音轨)" tvg-logo="" group-title="港澳",無線新聞台(多音轨)
+vstc://6011
+#EXTINF:-1 tvg-id="NOW 新聞台(多音轨)" tvg-name="NOW 新聞台(多音轨)" tvg-logo="" group-title="港澳",NOW 新聞台(多音轨)
+vstc://6012
+#EXTINF:-1 tvg-id="NOW 直播台(多音轨)" tvg-name="NOW 直播台(多音轨)" tvg-logo="" group-title="港澳",NOW 直播台(多音轨)
+vstc://6013
+#EXTINF:-1 tvg-id="NOW 財經台(多音轨)" tvg-name="NOW 財經台(多音轨)" tvg-logo="" group-title="港澳",NOW 財經台(多音轨)
+vstc://6014
+#EXTINF:-1 tvg-id="Now 爆谷台(多音轨)" tvg-name="Now 爆谷台(多音轨)" tvg-logo="" group-title="港澳",Now 爆谷台(多音轨)
+vstc://6015
+#EXTINF:-1 tvg-id="Now 星影台(多音轨)" tvg-name="Now 星影台(多音轨)" tvg-logo="" group-title="港澳",Now 星影台(多音轨)
+vstc://6016
+#EXTINF:-1 tvg-id="Now 華劇台(多音轨)" tvg-name="Now 華劇台(多音轨)" tvg-logo="" group-title="港澳",Now 華劇台(多音轨)
+vstc://6293
+#EXTINF:-1 tvg-id="MOVIE MOVIE(多音轨)" tvg-name="MOVIE MOVIE(多音轨)" tvg-logo="" group-title="港澳",MOVIE MOVIE(多音轨)
+vstc://6713
+#EXTINF:-1 tvg-id="Now Golf 2(多音轨)" tvg-name="Now Golf 2(多音轨)" tvg-logo="" group-title="港澳",Now Golf 2(多音轨)
+vstc://6742
+#EXTINF:-1 tvg-id="Now Golf 3(多音轨)" tvg-name="Now Golf 3(多音轨)" tvg-logo="" group-title="港澳",Now Golf 3(多音轨)
+vstc://6595
+#EXTINF:-1 tvg-id="NOW  Prime(多音轨)" tvg-name="NOW  Prime(多音轨)" tvg-logo="" group-title="港澳",NOW  Prime(多音轨)
+vstc://6017
+#EXTINF:-1 tvg-id="NOW 英超 621(多音轨)" tvg-name="NOW 英超 621(多音轨)" tvg-logo="" group-title="港澳",NOW 英超 621(多音轨)
+vstc://6018
+#EXTINF:-1 tvg-id="NOW  NBA 641(test)" tvg-name="NOW  NBA 641(test)" tvg-logo="" group-title="港澳",NOW  NBA 641(test)
+vstc://6529
+#EXTINF:-1 tvg-id="NOW sports 1(多音轨)" tvg-name="NOW sports 1(多音轨)" tvg-logo="" group-title="港澳",NOW sports 1(多音轨)
+vstc://6522
+#EXTINF:-1 tvg-id="NOW sports 2(多音轨)" tvg-name="NOW sports 2(多音轨)" tvg-logo="" group-title="港澳",NOW sports 2(多音轨)
+vstc://6523
+#EXTINF:-1 tvg-id="NOW sports 3(多音轨)" tvg-name="NOW sports 3(多音轨)" tvg-logo="" group-title="港澳",NOW sports 3(多音轨)
+vstc://6524
+#EXTINF:-1 tvg-id="NOW sports 4(多音轨)" tvg-name="NOW sports 4(多音轨)" tvg-logo="" group-title="港澳",NOW sports 4(多音轨)
+vstc://6525
+#EXTINF:-1 tvg-id="NOW sports 5(多音轨)" tvg-name="NOW sports 5(多音轨)" tvg-logo="" group-title="港澳",NOW sports 5(多音轨)
+vstc://6526
+#EXTINF:-1 tvg-id="NOW sports 6(多音轨)" tvg-name="NOW sports 6(多音轨)" tvg-logo="" group-title="港澳",NOW sports 6(多音轨)
+vstc://6527
+#EXTINF:-1 tvg-id="NOW sports 7(多音轨)" tvg-name="NOW sports 7(多音轨)" tvg-logo="" group-title="港澳",NOW sports 7(多音轨)
+vstc://6528
+#EXTINF:-1 tvg-id="Now Sports Plus(多音轨)" tvg-name="Now Sports Plus(多音轨)" tvg-logo="" group-title="港澳",Now Sports Plus(多音轨)
+vstc://6418
+#EXTINF:-1 tvg-id="千禧經典台" tvg-name="千禧經典台" tvg-logo="" group-title="港澳",千禧經典台
+vstc://6019
+#EXTINF:-1 tvg-id="TVB 兒童台(多音轨)" tvg-name="TVB 兒童台(多音轨)" tvg-logo="" group-title="港澳",TVB 兒童台(多音轨)
+vstc://6020
+#EXTINF:-1 tvg-id="黃金華語劇(多音轨)" tvg-name="黃金華語劇(多音轨)" tvg-logo="" group-title="港澳",黃金華語劇(多音轨)
+vstc://6021
+#EXTINF:-1 tvg-id="TVB 華語劇(多音轨)" tvg-name="TVB 華語劇(多音轨)" tvg-logo="" group-title="港澳",TVB 華語劇(多音轨)
+vstc://6022
+#EXTINF:-1 tvg-id="TVB 戲曲台(多音轨)" tvg-name="TVB 戲曲台(多音轨)" tvg-logo="" group-title="港澳",TVB 戲曲台(多音轨)
+vstc://6023
+#EXTINF:-1 tvg-id="TVB 亞洲劇(多音轨)" tvg-name="TVB 亞洲劇(多音轨)" tvg-logo="" group-title="港澳",TVB 亞洲劇(多音轨)
+vstc://6024
+#EXTINF:-1 tvg-id="TVB 粵語台" tvg-name="TVB 粵語台" tvg-logo="" group-title="港澳",TVB 粵語台
+vstc://6025
+#EXTINF:-1 tvg-id="TVB    EYT" tvg-name="TVB    EYT" tvg-logo="" group-title="港澳",TVB    EYT
+vstc://6656
+#EXTINF:-1 tvg-id="TVB 獎門人" tvg-name="TVB 獎門人" tvg-logo="" group-title="港澳",TVB 獎門人
+vstc://6655
+#EXTINF:-1 tvg-id="TVB 識食台" tvg-name="TVB 識食台" tvg-logo="" group-title="港澳",TVB 識食台
+vstc://6657
+#EXTINF:-1 tvg-id="TVB 識嘆台" tvg-name="TVB 識嘆台" tvg-logo="" group-title="港澳",TVB 識嘆台
+vstc://6658
+#EXTINF:-1 tvg-id="TVB 音樂台" tvg-name="TVB 音樂台" tvg-logo="" group-title="港澳",TVB 音樂台
+vstc://6659
+#EXTINF:-1 tvg-id="TVB 金曲台" tvg-name="TVB 金曲台" tvg-logo="" group-title="港澳",TVB 金曲台
+vstc://6660
+#EXTINF:-1 tvg-id="TVB 煲劇台" tvg-name="TVB 煲劇台" tvg-logo="" group-title="港澳",TVB 煲劇台
+vstc://6661
+#EXTINF:-1 tvg-id="TVB 劇場台" tvg-name="TVB 劇場台" tvg-logo="" group-title="港澳",TVB 劇場台
+vstc://6662
+#EXTINF:-1 tvg-id="TVB 話當年" tvg-name="TVB 話當年" tvg-logo="" group-title="港澳",TVB 話當年
+vstc://6663
+#EXTINF:-1 tvg-id="TVB 體育台" tvg-name="TVB 體育台" tvg-logo="" group-title="港澳",TVB 體育台
+vstc://6664
+#EXTINF:-1 tvg-id="黃金翡翠台" tvg-name="黃金翡翠台" tvg-logo="" group-title="港澳",黃金翡翠台
+vstc://6026
+#EXTINF:-1 tvg-id="鳳凰中文台" tvg-name="鳳凰中文台" tvg-logo="" group-title="港澳",鳳凰中文台
+vstc://6027
+#EXTINF:-1 tvg-id="鳳凰香港台" tvg-name="鳳凰香港台" tvg-logo="" group-title="港澳",鳳凰香港台
+vstc://6028
+#EXTINF:-1 tvg-id="鳳凰資訊台" tvg-name="鳳凰資訊台" tvg-logo="" group-title="港澳",鳳凰資訊台
+vstc://6029
+#EXTINF:-1 tvg-id="TVB娛樂新聞" tvg-name="TVB娛樂新聞" tvg-logo="" group-title="港澳",TVB娛樂新聞
+vstc://6030
+#EXTINF:-1 tvg-id="美亞電影台(多音轨)" tvg-name="美亞電影台(多音轨)" tvg-logo="" group-title="港澳",美亞電影台(多音轨)
+vstc://6031
+#EXTINF:-1 tvg-id="天映經典頻道(多音轨)" tvg-name="天映經典頻道(多音轨)" tvg-logo="" group-title="港澳",天映經典頻道(多音轨)
+vstc://6032
+#EXTINF:-1 tvg-id="台視" tvg-name="台視" tvg-logo="" group-title="臺灣",台視
