@@ -1,0 +1,191 @@
+{
+  
+    "wallpaper": "https://tuapi.eees.cc/api.php?category=fengjing&type=302",
+    "sites": [
+        {
+            "key": "JSON读取",
+            "name": "JSON源",
+            "type": 3,
+            "api": "./py-/本地json源读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "m3u读取",
+            "name": "M3U源",
+            "type": 3,
+            "api": "./py-/本地m3u源读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "TXT读取",
+            "name": "TXT源",
+            "type": 3,
+            "api": "./py-/本地txt源读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+       {
+    "key": "本地PY.JS读取，自动配置",
+    "name": "PY.JS源",
+    "type": 3,
+    "api": "./py-/自动PY.JS配置 auto_json.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "playerType": 2
+      },
+        {
+            "key": "自动生成lives配置(自用)",
+            "name": "TXT.M3U源",
+            "type": 3,
+            "api": "./py-/自动lives配置.auto_json.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+    "key": "国内直播",
+    "name": "国内直播 PY",
+    "type": 3,
+    "api": "./py-/瑟女直播.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "playerType": 2
+      },
+        {
+    "key": "国内直播(频道)",
+    "name": "直播频道 PY",
+    "type": 3,
+    "api": "./py-/瑟女直播(频道).py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "playerType": 2
+      },
+        {
+    "key": "九区",
+    "name": "九区[Aure]",
+    "type": 3,
+    "api": "./py-/九区618视频.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "playerType": 2
+      },
+       {
+            "key": "磁力读取",
+            "name": "磁力源",
+            "type": 3,
+            "api": "./py-/本地磁力源读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "综合带图片读取",
+            "name": "综合源(图)读取",
+            "type": 3,
+            "api": "./py-/综合源(图)读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "本地综合源(有图)搜索",
+            "name": "综合源(图)搜索",
+            "type": 3,
+            "api": "./py-/综合源(图)搜索.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "百合DB库多目录读取",
+            "name": "DB库多目录读取",
+            "type": 3,
+            "api": "./py-/百合DB库多目录☆读取.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "虚拟分类",
+            "name": "DB库虚拟分类",
+            "type": 3,
+            "api": "./py-/百合DB纯虚拟☆分类.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "涩库",
+            "name": "新涩☆库",
+            "type": 3,
+            "api": "./py-/新涩☆库.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
+            "key": "批量修改文件名",
+            "name": "批量修改文件名(自用)",
+            "type": 3,
+            "api": "./py-/批量修改源文件名.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        },
+       {
+            "key": "测试",
+            "name": "测试",
+            "type": 3,
+            "api": "./py-/测试.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playerType": 2
+        }
+    ],
+    "lives": [
+        {
+            "name": "私密",
+            "type": 0,
+            "url": "file:///storage/emulated/0/tvbox/电视/松视成人.txt",
+            "playerType": 1,
+            "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+        } 
+    ]
+}
