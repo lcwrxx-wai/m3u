@@ -561,3 +561,475 @@ https://cdn.qd.je/163189/dsdy
 #EXTINF:-1 tvg-id="東森戲劇台" tvg-name="東森戲劇台" tvg-logo="https://iptv.yang-1989.xyz/logo/東森戲劇台.webp" group-title="Juli-God",東森戲劇台
 https://cdn.qd.je/163189/dsxj
 #EXTINF:-1 tvg-id="東森洋片台" tvg-name="東森洋片台" tvg-logo="https://iptv.yang-1989.xyz/logo/東森洋片台.webp" group-title="Juli-God",東森洋片台
+# FreeTV 免费直播源 · 酷9 P2P 台单（tvbus）来源 https://freetv.us.ci/tvbus.m3u
+#EXTINF:-1 group-title="FreeTV·港澳",翡翠臺
+tvbus://4ZoPc49rRqxUfZaFxXMnib73euxWazkaQP8xH1MfSXVH5Kqd5P
+#EXTINF:-1 group-title="FreeTV·港澳",耀才財經
+tvbus://4PpsVnb8nyyfdEGd8nnJ7rxL8yH8PsMFa5tDyPAMauxCicNzrQ
+#EXTINF:-1 group-title="FreeTV·港澳",陽光衛視
+tvbus://4T7xowPrYqVkmU269Ek2ctJbPyXu6uwZEpv8FvNoQFatY19TnM
+#EXTINF:-1 group-title="FreeTV·港澳",香港國際財經臺
+tvbus://4SzwjZiD9dAHRbiGAsEZhWxqRs3CN7aaRJgegYx5pJh7FVfJQ8
+#EXTINF:-1 group-title="FreeTV·港澳",香港衛視HKS
+tvbus://3U1omh1EtV2BAUfqG6gVgdRUaRKQgv1siJKKNGxxAfuZEhuVK1
+#EXTINF:-1 group-title="FreeTV·港澳",鳳凰中文臺
+tvbus://3iUUm17iL22DhjopDNMjKaAVVUGgMzwCwUyg8bwvWRb6U5LNEu
+#EXTINF:-1 group-title="FreeTV·港澳",鳳凰衛視臺
+tvbus://4T1W2W4bk8TNJn3orFEaii2ytXWmFhV4U81JHyqQYeTfsauWdE
+#EXTINF:-1 group-title="FreeTV·港澳",鳳凰資訊臺
+tvbus://3u98EH8RMRFkErMsDVMSg7ET5ZgwCzFnVdtNr2vLwoBgBfq7Zv
+#EXTINF:-1 group-title="FreeTV·港澳",鳳凰香港
+tvbus://3SZpYApwpMkeekjk2uTrYuPhjVNDwRTvpMtu4NrdqUA6FFg8Tf
+#EXTINF:-1 group-title="FreeTV·港澳",黃金翡翠臺
+tvbus://3YFLyZaJxEbtGgoYUEQSGpD7RaetLSgB3G3j3YwUyfnwcfTEiN
+#EXTINF:-1 group-title="FreeTV·港澳",HOY TV
+tvbus://3fsky22Yu9aeGT61yTYB2SwxEs3TTyvJCtcSYJuP6nNNpMsmKq
+#EXTINF:-1 group-title="FreeTV·港澳",HOY資訊臺
+tvbus://2yaz1i7uNJeMy3JnWpPdqDVLbZuXagLFrbgP37oBBaqa7Ap43Q
+#EXTINF:-1 group-title="FreeTV·港澳",NOW LIVE
+tvbus://4qkdbN15jajLLPwauEnM3m5wkAe75f9xwwmxBeDxqBzqMhed7q
+#EXTINF:-1 group-title="FreeTV·港澳",NOW NEWS
+tvbus://4dXxzBvTbVvQfJ7pwYyEthkgFWLaEzrpW9pWXwwyJ8LWsxukmP
+#EXTINF:-1 group-title="FreeTV·港澳",RTHK TV 31
+tvbus://3vzY42gk8JqMRrvQxYBcAVuYXyW22BNJAgG41vDQt8fpERqN9E
+#EXTINF:-1 group-title="FreeTV·港澳",RTHK TV 32
+tvbus://4e3eHVUVwdxR9MWwfMNvWTuZKP8BMx1Jkbet6yeDaxP2sgybJQ
+#EXTINF:-1 group-title="FreeTV·港澳",TVB J1
+tvbus://4oR14F8bsLdPpAbDRS63VJ2bUWFmjf6c3eZJ86tW7gyf8mXfGA
+#EXTINF:-1 group-title="FreeTV·港澳",TVB PLUS
+tvbus://4qi7bQoxzBMEY7JfggBvQWVm56FWKh5t6MmZX2eqB4vHxDUvXM
+#EXTINF:-1 group-title="FreeTV·港澳",TVBS 新聞
+tvbus://33u2APkx9RkxYTyy91YuBDwhPBgXzoGmR3LCzQ1R4Taewv3xcf
+#EXTINF:-1 group-title="FreeTV·港澳",TVB娛樂新聞臺
+tvbus://2z7jue6gHi7hr4Ahhzsqo2njWoMP5KzfKvxGbYAQkVunJvw2F1
+#EXTINF:-1 group-title="FreeTV·港澳",TVB明珠臺
+tvbus://4BqCdYAZkr9XV3h6u31zxiJeGhf2usCKVGgwFruGHUNRHeT7Jc
+#EXTINF:-1 group-title="FreeTV·港澳",TVB星河頻道
+tvbus://4UDLWzVQjbjDZoaGyybusTUZztjaCq8crLjFKsCxV52nD2bLrw
+#EXTINF:-1 group-title="FreeTV·港澳",TVB無線新聞臺
+tvbus://2xLZVpbSrZkZFyE9XW41iYb4Z9GKDDKi1JSa7FiKP5182xjg95
+#EXTINF:-1 group-title="FreeTV·港澳",TVB經典
+tvbus://3E1s9PeDYDG7koQZgUDUpiBTZQ4DQnEKDedQSEant3bbqCiWD9
+#EXTINF:-1 group-title="FreeTV·港澳",VIU TV 6
+tvbus://3jvCWc3jWRg5uS8Jd9t51NXQ4khzmHowtm6t2bSF5Affmdokvb
+#EXTINF:-1 group-title="FreeTV·港澳",VIUTV
+tvbus://3NkG3fw2RJjQrEU2f5P6FY5JVKokJbNqvdXn6fdC7v7mtoyz1a
+#EXTINF:-1 group-title="FreeTV·港澳",新時代 1
+tvbus://46n9HxRUAPvAFTPQpPzCMfu8uE1uzFszFPt1VHyAnCmcjSiSve
+#EXTINF:-1 group-title="FreeTV·港澳",新時代 2
+tvbus://3FG5H2hsShTxJnJkucgmrynySKjf16JFYepwyio3sXhZKQ8TpT
+#EXTINF:-1 group-title="FreeTV·港澳",新時代西部
+tvbus://3bvJBVWF8wmrkp15D9bNo616gEitRrPKXoaAEH6Brhb5aPH2P4
+#EXTINF:-1 group-title="FreeTV·港澳",有線18臺
+tvbus://36tV14iQdQUsMmkLduRoRyZkWXpUr95dQHy4eLs4SVGWMheaTq
+#EXTINF:-1 group-title="FreeTV·港澳",澳門蓮花
+tvbus://34HoZHGVjbG6vaCs1cUptUhM5NNfU9BbbPviE2szGLDG8PC8to
+#EXTINF:-1 group-title="FreeTV·港澳",澳門衛視
+tvbus://4QZRDpDNpK3mmq6AAfPdTXrDvbPeP8Lu7ebgLuq5uJf7jCzXf2
+#EXTINF:-1 group-title="FreeTV·港澳",罪案偵緝
+tvbus://3FTRRDXZ3fGeKuSSogZUM9ppfJKPCL5GPWny7CojFCynd8iEpF
+#EXTINF:-1 group-title="FreeTV·臺灣",AXN臺灣
+tvbus://4qLssqfQ5WHuC4Fwwttc4jtuGr8qwZYk7K42dYjcCfCzST5PHn
+#EXTINF:-1 group-title="FreeTV·臺灣",CLASSICA 古典樂
+tvbus://3rAeNMQMRqf95XUdVg2uDaK1xZr4XLPNHkjb7L2r8X5YYZLAKd
+#EXTINF:-1 group-title="FreeTV·臺灣",CN卡通
+tvbus://4QzPLVZ1jB4BSgXz5GQrJGQQk5REC81YNJYUkViDSmjmcGUEbU
+#EXTINF:-1 group-title="FreeTV·臺灣",DAZN 1
+tvbus://3ZuCH2U3YBQShWXiWZSKir8MaTahdbxwfqA1vrtNuwutVWMMTp
+#EXTINF:-1 group-title="FreeTV·臺灣",DAZN 2
+tvbus://4D13MJQ6AMZqYnxa78kro7qdnUDTnCtwqKJEep8Urv8AVRzbCt
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA  1
+tvbus://3jWfpipEi6rJR5aGHxBtRRYBeFeKgqJKdt6afcG6RDeCsgS9c2
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA 2
+tvbus://4FYx9MjNs8aCfkSCL4jLgHEX4LuPnXWAKD1gmYZQmN6phrEnEP
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA 3
+tvbus://3bxScykisfdkMkC1PhVkuLyVjncazaCNS4GeWVQmxNnz2k9y8m
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA 4
+tvbus://44WPFsfT8nbwx3SVnBMTkpbopcTR5YWC61KjNqRdkZfuVVCoet
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX1
+tvbus://4LhDaBRugkgVyqGizVs4S2ChNmiGwjzJzFJobjRgz9GmhGATdW
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX2
+tvbus://4s7oJBSrtyUfRYC19RYGVbfkikQC9WFTm4SHfGFDZPw9FD3FLJ
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX3
+tvbus://478Md8fex1oLJkAFux5Dn4T9HJd2BwxbRYQhm1mDRkYxSu9Bsp
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX4
+tvbus://4eWVts1WGtLjnq2U5SMhTmNTy3rDqYqUAX7PfQZhxacqKAwmoB
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX5
+tvbus://424JGd2o5xWmJY5XfG2f1y3TG9JJpbXx1ZxD8dRixp4x5nSjTP
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX6
+tvbus://4adEjpmfTULS8VNY1BxZRmavvQn1SCMBNCcL54tihaoraK3T6V
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX7
+tvbus://4mMqwK8G6wxbqs53FuVMKoS6Y9oHZz11FSaEuUiGpwSDy9i9t5
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA MAX8
+tvbus://4CZSVTG4gANxeicXtEYAgwQuf34udixv2eRryW6CYhGkeTJQQ8
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA影劇臺
+tvbus://2xJL34zgjJwG4C1on8fWNYDnSwUZP14T2V9TPHFwiheSf6WthH
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTA綜合
+tvbus://4Y3sck6GkwFstUcdqRrXG6R91rLkuuFqjRMPDxDCpvciNdogpp
+#EXTINF:-1 group-title="FreeTV·臺灣",ELTV英語學習臺
+tvbus://4gRxAXsdyputkuJ4wph8jhr7kq6mX4KLR11K3gbDT6xvPPkpmm
+#EXTINF:-1 group-title="FreeTV·臺灣",EYE TV旅遊
+tvbus://3hpxxBD9YadeVzoFJKqmGovZRL6F3CzDsndSEp3GhReJ3MxpGu
+#EXTINF:-1 group-title="FreeTV·臺灣",I-FUN 動漫臺
+tvbus://3dYMBWApUCyLqV6tEznugW99Xshb5YUpy6cKrUy7tBGUFqYM5i
+#EXTINF:-1 group-title="FreeTV·臺灣",JET綜合
+tvbus://4ArGKPQR3DiHcmWKcMqhDVZgBEKXY9n47kbFCmmiJhxACkUWJk
+#EXTINF:-1 group-title="FreeTV·臺灣",LIVEABC互動英語頻道
+tvbus://4FZJKkwZ2v5J6N5pwMiu1BZDc1Tx9mKsJVo5VxwUcmoSuGnxj7
+#EXTINF:-1 group-title="FreeTV·臺灣",MOMO綜合臺
+tvbus://4Z3r9L1oDfRB16TtjFpXN482h5ReRiy45vGskHGbwuriMTjjmE
+#EXTINF:-1 group-title="FreeTV·臺灣",MTV LIVE 臺灣
+tvbus://3ezuQZAjTDLL1DdA54xrH9ZcfJXcG9UTsKvuQhgD9R3a18nmc6
+#EXTINF:-1 group-title="FreeTV·臺灣",TVBS精采
+tvbus://4nYn2zukL4zFEqLJdjFCLRZWp41hJ7JkZG4FYYS8Y4p1pu1Jgi
+#EXTINF:-1 group-title="FreeTV·臺灣",VIVA 1臺
+tvbus://4XAG3U9G8yiRs9WD5tGz1HxsnA1bJBLa5JMmG4QvQ9jDqpoAEo
+#EXTINF:-1 group-title="FreeTV·臺灣",ViVa 2臺
+tvbus://3p1YYfFAbNMkBXdLCWR8ZihaFCPwsRw56pXGFjMPbqKWr6SDFT
+#EXTINF:-1 group-title="FreeTV·臺灣",Z頻道
+tvbus://3CJQ6QyfFMzwpUD5cg8ze52w5HnZGBevargqLCs8GkCN5GqJeB
+#EXTINF:-1 group-title="FreeTV·臺灣",三立INEWS
+tvbus://4KGmvuU7JmBmquRGJdyEXjLkM9NLo2yUwhS2LYfxi1RwFw4N4b
+#EXTINF:-1 group-title="FreeTV·臺灣",三立戲劇臺
+tvbus://3vspt8zPM2AH7Yi5bg2ZkhNMKE6AoMTZU1J9UTCdH7NqRMBya9
+#EXTINF:-1 group-title="FreeTV·臺灣",三立新聞臺
+tvbus://4kya4uKHT3KMHvt7jBCN45KTrnCrPRxqtDGNYfEFXzyeSfJVE4
+#EXTINF:-1 group-title="FreeTV·臺灣",三立綜合臺
+tvbus://3PCDVt3xovX1THn928czRaYs7o6R1VyJN8YMgKjeV12g8rqa3k
+#EXTINF:-1 group-title="FreeTV·臺灣",三立臺灣臺
+tvbus://4kuAAuzLioajb4MeNP5MKspBRYTvdhvhUUDq4Kj8ikgTnUXSkv
+#EXTINF:-1 group-title="FreeTV·臺灣",三立都會臺
+tvbus://4DEEV5cPgwvaCab32piZtDyBnWDmPCE92FmrzFgs8ZvX7Qc1pB
+#EXTINF:-1 group-title="FreeTV·臺灣",中天亞洲臺
+tvbus://3bqGbDMxNFt16EuH8biUPJTiyBSu4fZS1VNovhLFfVUKTQZFPA
+#EXTINF:-1 group-title="FreeTV·臺灣",中天娛樂臺
+tvbus://3b8LGH9pZN7ezVQSajNHytszDo2SRcEFeaaVyQ4BqtoG9c25V8
+#EXTINF:-1 group-title="FreeTV·臺灣",中天綜合臺
+tvbus://32FRNW4GdxjzKc4WMucTkCz1m7pugQ34GAwbN9LkSK4Mfroxk6
+#EXTINF:-1 group-title="FreeTV·臺灣",中視CTV
+tvbus://45kPaFv9EYgf7VwcHh8u1esTDSpaKKKEP8XiK1ZesCGTp2DWyt
+#EXTINF:-1 group-title="FreeTV·臺灣",中視新聞HD
+tvbus://3ahejT4bZVgftsKHzXK6tULzCHbQ4vaGxYfFntaWbmXosnBHRR
+#EXTINF:-1 group-title="FreeTV·臺灣",中視經典臺
+tvbus://2zD75SHeMd1qsC2vWg86Ywqj2cLkjTTJjfpF9toaW42mKstPGi
+#EXTINF:-1 group-title="FreeTV·臺灣",中視菁采臺
+tvbus://4rFLbVG8NMM4dYquQUaSc7GozSKQXQzKH5NE7JqBDCCEHjZz4S
+#EXTINF:-1 group-title="FreeTV·臺灣",亞洲美食
+tvbus://4p2VWHqiEVC1gfx236U3wV6CECLFsDf8jDv3f8wmkvSPEbogMs
+#EXTINF:-1 group-title="FreeTV·臺灣",人間衛視
+tvbus://4rfQasxohahUcTgZzJYXM5qRw7QfLcH3yi8gtiSjMnuAccqkFK
+#EXTINF:-1 group-title="FreeTV·臺灣",佛衛慈悲臺
+tvbus://3fVPwSLx8DRHb3kHevEZFRiZa75avryohjss1G9oggH5Pr5Bt2
+#EXTINF:-1 group-title="FreeTV·臺灣",信吉衛視
+tvbus://3QxLrKtdmT1YfmQbmQm5JRRHpQJ7qfpg8C6d6GR37o8cDGx8tG
+#EXTINF:-1 group-title="FreeTV·臺灣",信大電視
+tvbus://3LchpBPthZRY5wru3y48Csk1KamB2M7ZWapXHL9ueJ5C5s1efW
+#EXTINF:-1 group-title="FreeTV·臺灣",八大娛樂
+tvbus://4sAjm2BGonveguwZQCtYK7cMTphCQFG7v3uUQFaicAUbGXzsGS
+#EXTINF:-1 group-title="FreeTV·臺灣",八大戲劇HD
+tvbus://4E4YXfSqRqAVNMtJJ5aWSEuric68fHRWBeKeMwfXrTgGpyRVTW
+#EXTINF:-1 group-title="FreeTV·臺灣",八大第1臺HD
+tvbus://4TcGBvHa43HwtL25CAJAQpujfduXaiFTRaDxQhGzY5Cc6PpDqb
+#EXTINF:-1 group-title="FreeTV·臺灣",八大精彩
+tvbus://34o4uBnDwSbsZ3SPVVKrdD33BR72B4ANFqaWw9AJoXwATpKHzm
+#EXTINF:-1 group-title="FreeTV·臺灣",八大綜合HD
+tvbus://3m5HpmJ9RNThF8nc6g13m8DLS2DoD7581q47FiX76jd1yc86s4
+#EXTINF:-1 group-title="FreeTV·臺灣",八大綜藝
+tvbus://3sHstV8SUzDBVqsZKAjFGG9AvZbJ1pryTW4xeFQmwB3JrNncvE
+#EXTINF:-1 group-title="FreeTV·臺灣",公視2HD
+tvbus://42pqX7d9T8nUMZbEMEJKLmG3wDbD1Tm7bD9mE1E8BszwTm7SBU
+#EXTINF:-1 group-title="FreeTV·臺灣",公視3HD
+tvbus://4k72XQXUA4VLJkmxh8dmvAd4WchrJQxeNQW7fd73Rgk5GGXokk
+#EXTINF:-1 group-title="FreeTV·臺灣",公視戲劇
+tvbus://392xzKcKjjJVm4cEZkJeeh8G73jJkmEr4vJRSx8L6HyuMbKMWU
+#EXTINF:-1 group-title="FreeTV·臺灣",動物星球
+tvbus://3JUUSQBCyZAX9vBQ78Nb8xnCGHan82Xg5CoKkgLETZ8HyvZUtG
+#EXTINF:-1 group-title="FreeTV·臺灣",博斯無限2
+tvbus://4Gq1AejcC5mba16urNC2KT6MkVvZio9irf3kYj8NcizHN5nhtQ
+#EXTINF:-1 group-title="FreeTV·臺灣",博斯網球
+tvbus://4dW2zuTsdi4WAe3CkAQ9mAFYVtywHgjBLyBxxqb6nh5LF67EK7
+#EXTINF:-1 group-title="FreeTV·臺灣",博斯運動I
+tvbus://3kGT7rkpv1vTriATvMftPcstVENaQuejjmFwn5E9Xpk1hMVoXe
+#EXTINF:-1 group-title="FreeTV·臺灣",博斯魅力
+tvbus://4LWZy5WB8ngVR1MWjckwJSWu3B3PX85C7dv7h88CpYC1NA3nvG
+#EXTINF:-1 group-title="FreeTV·臺灣",原住民族電視
+tvbus://4b5jGoXFAHR8QpqWCkZiNpNBErp2RJ9nQqH8vdzvWZNGx2Uf9s
+#EXTINF:-1 group-title="FreeTV·臺灣",國興衛視
+tvbus://31EN6n54aSztKTXEEstqnYpGJFW9KBWetDKNgbEc3rkPWaWdT5
+#EXTINF:-1 group-title="FreeTV·臺灣",壹電視新聞
+tvbus://4TyquPihFBKyn1ZgdQC15tqKetXjEJbwmBXvBcj5KuZxUMdB8a
+#EXTINF:-1 group-title="FreeTV·臺灣",大愛一臺
+tvbus://48sMqednccJStNRU5w6rRAJorozm2w3XuHYV9NQ6MXn9cSD1QK
+#EXTINF:-1 group-title="FreeTV·臺灣",大愛二臺HD
+tvbus://4WJWXLZ1dSdzJ2s6kWf5swcu6KPPTPERSem6Q31LsWDRT1P5KM
+#EXTINF:-1 group-title="FreeTV·臺灣",大立電視臺
+tvbus://3o2zX18PdbrJvnaJRGsgYFSjr5LZ6sRTbg5YMgYcSE66jkvU7N
+#EXTINF:-1 group-title="FreeTV·臺灣",富立電視臺
+tvbus://3otES4Us1GX9RuiRvRwVTUUnHDowtHNVbYusqAUWeV7eTWeWpo
+#EXTINF:-1 group-title="FreeTV·臺灣",寰宇新聞台灣
+tvbus://4r24DWTpb3cXxw6AfpM4AXjEYHkdeN3fbW6Hr3T5BXUmmCjeVa
+#EXTINF:-1 group-title="FreeTV·臺灣",寰宇新聞臺
+tvbus://4N1jjWcvwRYZqiNk2eNKkDTbNvMYdDJxHdon1N9WNstyXSd9RK
+#EXTINF:-1 group-title="FreeTV·臺灣",寰宇財經臺
+tvbus://3wqQijrASptVigzibcjQBTE6wPFeA8vbYxazKCotY5tsDZC9Mw
+#EXTINF:-1 group-title="FreeTV·臺灣",年代MUCH
+tvbus://3vHnG5zfrqaiEDZfudaFJY5kHMHUN9QBVa86srGQumrGBmjafE
+#EXTINF:-1 group-title="FreeTV·臺灣",年代新聞臺
+tvbus://3Arpeg23RPcvxdD4sXAH2WZkkJ2VYURxhBJDskGTEVuKzDNnuk
+#EXTINF:-1 group-title="FreeTV·臺灣",幸福空間居家
+tvbus://4cbPyhPAEG6LW25xn4r5UYsJkWWBu4ezPXyhjDo1WGcJ8GusF8
+#EXTINF:-1 group-title="FreeTV·臺灣",影迷數位電影臺
+tvbus://3QqVYfQpzsKQswxYgLgwc4Rd7UFyWKevrVu9FgTkKjzvR1wm31
+#EXTINF:-1 group-title="FreeTV·臺灣",智林體育臺
+tvbus://3dzx4MTaCnTovu6epA3cmZEJ1Mggmu8McwGu8Bpk7AXPYzRYcf
+#EXTINF:-1 group-title="FreeTV·臺灣",東森戲劇
+tvbus://3BA9w9Cd3QaXwX98PshKJDUtyE8ZoGKP9xk9kKRSUnZ4vXbxp4
+#EXTINF:-1 group-title="FreeTV·臺灣",東森洋片
+tvbus://3pL49aZD2TyhiQyWBXkc6k7pPePAoCC3qpWeXbiMcjbacbNZG2
+#EXTINF:-1 group-title="FreeTV·臺灣",東森綜合
+tvbus://3ntc3awUV3uL4gvU3hqafU3m2ngdGAdHRohfJQKXG5V59tvd2R
+#EXTINF:-1 group-title="FreeTV·臺灣",東森財經新聞
+tvbus://3YrVKyuStTijCkH3qLfdu8kgLQqtyAuBPr8YbHgFPzh9sswcaa
+#EXTINF:-1 group-title="FreeTV·臺灣",東森超視
+tvbus://2zrU3yEjeaQNcXvsLySKdxKV3mBq6yVi34Fi4n6E1MT1KodkXS
+#EXTINF:-1 group-title="FreeTV·臺灣",東森電影
+tvbus://4bBhDVmAULzhMpGgKkZMzgCTT6xcpG9XL8TVHo2Uk9MoLr5aQ5
+#EXTINF:-1 group-title="FreeTV·臺灣",東風衛視
+tvbus://4h1MpthRYZDGPgs2uQb25UhPPeUtxd7xdqvwbWVfFz6D8h4pgA
+#EXTINF:-1 group-title="FreeTV·臺灣",民視HD
+tvbus://4HNUo4MsvUvZBjEq1VuTn4WRM2zH2yYVAxKc2YMf9Np7DMGiGi
+#EXTINF:-1 group-title="FreeTV·臺灣",民視影劇
+tvbus://3rVo8Wgm91bRjxAdRexaA79Bdx9MSRaCgUHmnzhvTQ8LPyHyDV
+#EXTINF:-1 group-title="FreeTV·臺灣",民視新聞臺
+tvbus://4ei6np43Wc3FLxQARu9PPp7zcXynPjMLbBonA2yjdYJ3E6PBkv
+#EXTINF:-1 group-title="FreeTV·臺灣",民視旅遊臺
+tvbus://4ReSa5g49kfLp4LRxAi1JG6Dm9TnFciEruaQNngAqa5ML4unSF
+#EXTINF:-1 group-title="FreeTV·臺灣",民視無線臺
+tvbus://4TYJEpR4srtT1bMLcJFtc6jePGuhpYr6qz78jFC12QjATwEvEx
+#EXTINF:-1 group-title="FreeTV·臺灣",民視第一臺
+tvbus://4PxfSpG9QxNQQ5HkYqY9KQrf9r43x2mrFoMc4g4B7grtf6mzYF
+#EXTINF:-1 group-title="FreeTV·臺灣",民視綜藝
+tvbus://436RpJTqUJNSxdEtWgsjVJvdkSbzwMWzh9U1TRvCjsZVY1c4yf
+#EXTINF:-1 group-title="FreeTV·臺灣",民視臺灣臺
+tvbus://44CUsMUojRx9stowDLTbXt4CbsmcBYXMbNhi5F9UYM3YAc7toF
+#EXTINF:-1 group-title="FreeTV·臺灣",海豚綜合台
+tvbus://4PrXiqPC4snVisFUAdokndRFot519kyzaCSZKCgfnrtRTfQaWc
+#EXTINF:-1 group-title="FreeTV·臺灣",生命電視臺
+tvbus://2xbPSqfzDjNFpJYn7xKWNNi2LfNKuBKXq1nXiJJ1w4SwZ2y1kU
+#EXTINF:-1 group-title="FreeTV·臺灣",緯來戲劇臺
+tvbus://4o9gmbWJB8HPTYD8gcKAhYvfi8uWQPGAsa5SsB1YToc8u6MxY7
+#EXTINF:-1 group-title="FreeTV·臺灣",緯來綜合臺
+tvbus://39nEFnAyyknVWrUTZ1UwVuVDMFxcSENfDV1ueqZ291edfe2GtF
+#EXTINF:-1 group-title="FreeTV·臺灣",緯來育樂台
+tvbus://3FaTHvPJk9a69FjsD3qirvtpnsFg55MpnEMpSG4abrxfo6tJFa
+#EXTINF:-1 group-title="FreeTV·臺灣",緯來電影臺
+tvbus://49FAvpQAXECcTd3NtkxuFL7yDqw3rmTWEnh9UgdBfjhrSTCADQ
+#EXTINF:-1 group-title="FreeTV·臺灣",緯來體育台
+tvbus://4cQCh9Y1WFHtp3cvLLzKiBgT1ZuW7aMqv71unLkTUh5kXPCMAm
+#EXTINF:-1 group-title="FreeTV·臺灣",美食星球
+tvbus://4jHM6mGBeJNHsL88xmj4csbsRd8ewzqhAcR6AMiZhXQPT1uHaX
+#EXTINF:-1 group-title="FreeTV·臺灣",臺灣戲劇臺
+tvbus://4rXW5TUqe51TmjWpFDV9pYmWmDxQm8B57NkkNMtfmu5eUjwA4s
+#EXTINF:-1 group-title="FreeTV·臺灣",臺視 HD
+tvbus://3U8FKSZ2PmGgKTCsPFvar9vJ1MGqPt6ihj9eNgWPcsCUtvrmor
+#EXTINF:-1 group-title="FreeTV·臺灣",臺視新聞臺
+tvbus://484Ufuv46TtcFDsG2eCLYYykBDkmUBi7JaHD4mrv2jHvQ9wwMz
+#EXTINF:-1 group-title="FreeTV·臺灣",臺視財經
+tvbus://4Z4MbzreJRE8ZiNErDqFPeWivfrPAG8bdVSMsughBktbfcEcc4
+#EXTINF:-1 group-title="FreeTV·臺灣",華藏衛視
+tvbus://2zHhUkbfSjR3QK5Sr661WnyWRvAFtfkXCLV7meKm9ESsHMEr2p
+#EXTINF:-1 group-title="FreeTV·臺灣",華視新聞資訊
+tvbus://3VfgAyBCsuDVt1b5q6NMBC1Mp31k2ztwwwBPDQQgYcDa6g3yAF
+#EXTINF:-1 group-title="FreeTV·臺灣",親子臺
+tvbus://3o1kzZCaGbiKLhWgxrAyACQ3Lr8RaVa8nWiW2GuHssfL33JJ2f
+#EXTINF:-1 group-title="FreeTV·臺灣",達文西頻道
+tvbus://3j9ddVkqgrBLssruVuXurBRjMxbXnCSQ9FNQmNLj5mKpun9Wpz
+#EXTINF:-1 group-title="FreeTV·臺灣",采昌影劇
+tvbus://4cjCHVMwWKQP68bi1sCEFuDBjfqgM5BWp4GGP12UpY4JkPTPbK
+#EXTINF:-1 group-title="FreeTV·臺灣",金光布袋戲
+tvbus://4QQfoS23r1YFDtfYw5uUm3hoyf9nLZ6fpi4pgcNMYHs3gbyvED
+#EXTINF:-1 group-title="FreeTV·臺灣",電影原聲臺CMUSIC
+tvbus://4qfCQ8f53qHjQwRqf9iex96pZxLeVw9M5EaV7iasw8Xw2uUGz3
+#EXTINF:-1 group-title="FreeTV·臺灣",霹靂臺灣
+tvbus://3hStem9nCVuhdEA8vTH1QxdwgrLnuZXjJU3eLpCTAn8txNUg6y
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天卡通
+tvbus://4bZGY73XLzPL2X8bFfVxhjGhicDVVadjsQoqKXbVGYd7AJ5dFm
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天國際
+tvbus://4guLGH6vyMVxUwCZ5kXXepyiCDWUhVKp2kGxMDbA1UL51YUM56
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天戲劇
+tvbus://4ZcuJsH9qFkjqMditdYJjqFpaxSVFUpo7ERjQtmbMj8Rkjqpej
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天日本
+tvbus://3pwKbtBRso95swUKKzkbiqY3gGoAjMmhrWoUXe183FkupogNPc
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天映畫
+tvbus://4U8GA3DnvSwRTyADCT1mdgBwyB2B6KwArpNRYUa3fMiNtmut5N
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天歡樂
+tvbus://38wocyAsqkzidRB1P4pHYDji4Tg8cuezzh7WaD9ZAGY2CjNZJh
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天綜合
+tvbus://39mPFNV4waSTSAR7jvJ8XUPfMkV4xn42nr6XZzxAo4ioLZzhkx
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天育樂
+tvbus://3ZvBoW9qnenvdjB4AwTPw9bLbforiDAQALH7zB777sdC6RGyHT
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天資訊
+tvbus://3CDXScLbjsz3R4czAGXrmHFUgRGnwuLecH3xKouhdrYULecppM
+#EXTINF:-1 group-title="FreeTV·臺灣",靖天電影臺
+tvbus://4LtYii6KSHZuyALebrpDCEfjfgvKmBAEWd7nqMpkm58PWyny24
+#EXTINF:-1 group-title="FreeTV·臺灣",靖洋卡通
+tvbus://3WswoWi9ynzFTtEU7epEa2XxJWqAL5BCigSt6kncVqUMSHJZif
+#EXTINF:-1 group-title="FreeTV·臺灣",靖洋戲劇
+tvbus://3z4aAo6nnZxAcaDf2ayibUUvo7mu6pcE11PnGdT4NRkDpTxx3e
+#EXTINF:-1 group-title="FreeTV·臺灣",非凡商業
+tvbus://3He86yfvFyeWD4rsQMVRRes9io37QLGtpqy78fCmmFgReVacMg
+#EXTINF:-1 group-title="FreeTV·臺灣",非凡新聞HD
+tvbus://4pS6LgmNPcYDLhxEDFQRAwkBs2Kd4qo2rBdAAmEqYvKYgXK4jC
+#EXTINF:-1 group-title="FreeTV·臺灣",高點綜臺
+tvbus://3kixneRAYnSrY2cnXc1JmqAWqGD9FEvMDMXzXTKnj2ZDu7Nn9F
+#EXTINF:-1 group-title="FreeTV·臺灣",龍祥時代
+tvbus://3dXd2hfkJrCXxsiiVcPQN3ZPHpvH5FeZADZwf3k5buWFvV5vQh
+#EXTINF:-1 group-title="FreeTV·臺灣",龍華偶像
+tvbus://3eBZnFK5xAkF2c1qmL1nd57gTzqDR38okYxqDBpt7QANaZp6FW
+#EXTINF:-1 group-title="FreeTV·臺灣",龍華戲劇
+tvbus://46LeZqqBTKxT9XqJi2fqnak2ePhVTkZg69VunnVAqSC9MnXJNR
+#EXTINF:-1 group-title="FreeTV·臺灣",龍華日韓
+tvbus://3dtfFz6ziA1y2YTUtEWcKZgNkRLjxLyyeodND7Kgzg8zLQaLxj
+#EXTINF:-1 group-title="FreeTV·臺灣",龍華經典
+tvbus://3FcRikdCe4zhXhAyNFbUhAoUsC2Ev3YZmos8b4LojgoZmX73b8
+#EXTINF:-1 group-title="FreeTV·臺灣",龍華電影
+tvbus://3Q6wdmE3gqDgV4dVqrU2aSRoZGuCAjiy54jwFuUaLpoMczMadL
+#EXTINF:-1 group-title="FreeTV·電影",AFC
+tvbus://3UMT8WTiVMU1q4KJrmiVk5Yx4LB84k9YcbT36biudxqb1dRZgH
+#EXTINF:-1 group-title="FreeTV·電影",AFC HD
+tvbus://4P1UL37ZTVyRGj6nL8Bb3q9mU3EmcpK7JDWFLSFFcakkNkk9NK
+#EXTINF:-1 group-title="FreeTV·電影",AMC電影臺
+tvbus://4Gkd1GeLhAtoG427cPvXjaNFD1Mxug7ZSohAQ6pXGypbnofZ74
+#EXTINF:-1 group-title="FreeTV·電影",BOO HD
+tvbus://3ceKNKADMa3HJQymvhDRnn9Bi7R5j7sfWkNHCwEt9wYhsTVU1P
+#EXTINF:-1 group-title="FreeTV·電影",CATCHPLAY電影臺
+tvbus://3MgLGQvSfDHdpkWookAirXh8cddXcVgUx7uS8uYMQab2SNFVu6
+#EXTINF:-1 group-title="FreeTV·電影",CINEMAX(TW)
+tvbus://38zCne9aznRG1EqnXcFHNsSkFY7jodvq2H3F5g8Kpj4EdeuX8a
+#EXTINF:-1 group-title="FreeTV·電影",FASHION ONE
+tvbus://2y4Wtf4YaaJCieH4FSP8vMiTKsGyYgcuBouUwYH4xECdTrWhmg
+#EXTINF:-1 group-title="FreeTV·電影",HBO TW
+tvbus://3ptVUZLXCeTrQBukNHLFj4Yo34rjcRngGGpVdvNQWjVamp6fi6
+#EXTINF:-1 group-title="FreeTV·電影",全球財經台
+tvbus://3etvW5e9rsVKa8SQWAGBWvLYStZonteUC8ZhbTTpkdsBBSa3Vn
+#EXTINF:-1 group-title="FreeTV·電影",台視HD
+tvbus://3SUooGi8DtpxToUapVMwZXftLE575FVoJxGuXhogfiP7RWFkQy
+#EXTINF:-1 group-title="FreeTV·電影",國會頻道1
+tvbus://3hr7VCsnYNGeshiMqnMJj18NV1vGEsMSqQa2pfZd4tP9NSuWCD
+#EXTINF:-1 group-title="FreeTV·電影",好萊塢電影
+tvbus://4bxHwuDVHBoiJUZ4yfXvxKP77he4tKZmiCfkTg88okNP3bZNyz
+#EXTINF:-1 group-title="FreeTV·電影",客家電視
+tvbus://4WYpYGgG1Y5CNmbfA3DH685imUosm9agQP9rwwtwGAXqmPRxc7
+#EXTINF:-1 group-title="FreeTV·電影",美亞電影
+tvbus://3ZMFWugYHDncQ1AWfZZqurkFc1qiUmP6mpZSgfKoWziXvRGJVK
+#EXTINF:-1 group-title="FreeTV·體育",ARENA 2
+tvbus://3xpDDGSVArTL7v1c8hJn99LGZSMa43AFPxb8j8MhwgLbfBh8H4
+#EXTINF:-1 group-title="FreeTV·體育",ARENA HD
+tvbus://3YpNaHBYR8Cwd4Eir8Q6WnTdgVAodG3L58b7EhhPLcvH3VpyJM
+#EXTINF:-1 group-title="FreeTV·體育",ARENA SPORT 3
+tvbus://48232frJHrrxxrxoWdTTqcgEtrV3USPtpFdLobtadBBFz5TmpK
+#EXTINF:-1 group-title="FreeTV·體育",ARENA SPORT 4
+tvbus://4cNwc6r87KUNBbYvvNo5Xc4KQBdt98tEakT9ggT5sd9HF5uK64
+#EXTINF:-1 group-title="FreeTV·體育",ARENA SPORT 5
+tvbus://4Hj4gSSEJwJBPEuUmc5fvjdhZguZcPrW2ZfWGXz83jkmTX7Zd4
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS  3
+tvbus://37MLQNqRJn8bWQw57TCNkFSBn2aWRjpFxsH9BKs1M97raQFD1N
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 1
+tvbus://3YEMcHm1MXReVu89EaKTaU5naZhUXZG5uN47NNhYfNPFFAtka7
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 1 ID
+tvbus://4EWXQ6kC3nkAK6V37DUfDy6aEQDTsYkwUtjYmRwrGPg4kdsWSn
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 1 MY
+tvbus://3ZhdD11JeXHuRVBttcvyKJYT4krsRg7LPhwizSCgzPQPPEoajg
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 2
+tvbus://4WJJuqu3kZLPKouJ9KnBhtQ8nDje2qjEkqxTeqyfhnR4qDNwsn
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 2 ID
+tvbus://4sdmL8iizmb8jyx9byLYjwxeQsV8v8Crba8sbnckH9xixc5TdF
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS 4
+tvbus://4sV7x8rGPQgGkwA8rQR7YkRZkNoHeniMhBVbBhKpFhMoshLwub
+#EXTINF:-1 group-title="FreeTV·體育",BEIN SPORTS MAX
+tvbus://3142vwmMDbpw5etwYk56Q8Gt73dF4YScWY2xveBQpxSuDxFKq5
+#EXTINF:-1 group-title="FreeTV·體育",CHAMPIONS TV 1
+tvbus://4fddEnCMpyP7nywuBZySoKDXnfmepaGcVDUJYg8og6GYJwuASv
+#EXTINF:-1 group-title="FreeTV·體育",CHAMPIONS TV 2
+tvbus://3ZKW5NPEeXiMJkPoAz9GcYAaYgW491wsEBtuaSSWThVJQkwzNb
+#EXTINF:-1 group-title="FreeTV·體育",DIGI SPORTS 3 RO
+tvbus://3zEKg8piR3UYRxkZFhNxAvWbj7jYebP62E2FLueEpKzrjBS9be
+#EXTINF:-1 group-title="FreeTV·體育",ELEVEN SPORTS NETWORK-US
+tvbus://3T7YECRLNimaPLfFPkKxUh8sNLoBb599raj3Zbs3FbmSAsaFPD
+#EXTINF:-1 group-title="FreeTV·體育",ELTA  4臺
+tvbus://3FiXx5k9GUFfxqPLX9FFcYe61VrXJhJHmTayqsqDLdbxv7xQf8
+#EXTINF:-1 group-title="FreeTV·體育",ELTA 1臺
+tvbus://42ni2DCnZV6WzFYk1hTYJzv3HzXNxbFyHiJHFfLrY1vt6RjmUx
+#EXTINF:-1 group-title="FreeTV·體育",ELTA 2臺
+tvbus://4EQyoeS1YykMSSiESW9G8mb63sZ5wuiAQdCBX28rNNn58ojZfW
+#EXTINF:-1 group-title="FreeTV·體育",ELTA 3 臺
+tvbus://4PdmAyg6hUaMpZG2b6PUvXZ8utd1cecpxtw2GVA8eoGJFEeAxJ
+#EXTINF:-1 group-title="FreeTV·體育",ESPN U HD-US
+tvbus://49WMyaFa3dH1kqyFUyRBa4ZL74nqCmAySJgjavHmowrartdkmJ
+#EXTINF:-1 group-title="FreeTV·體育",ESPN-US
+tvbus://3GGa9t9hRc7B9HtXEannAn6hmCcFHDxK7C7BwEPL1rUpx7LHNA
+#EXTINF:-1 group-title="FreeTV·體育",EUROSPORT HD
+tvbus://3GN7Ynqnc45w6YAnCqPhknHwQmBdr8Po4bDAjQcwEE7iPLSCe4
+#EXTINF:-1 group-title="FreeTV·體育",FIGHT SPORT
+tvbus://3yySDUWJtEgq2bgU4qJ8VM8mjjTtQuTB5sxofE6fBKNUTxVGip
+#EXTINF:-1 group-title="FreeTV·體育",FOX SPORTS 1
+tvbus://3GLQLbwdb85n6NEhLpAeFpoJGUam8oDp9sGqWLcdwX9vVpGSkf
+#EXTINF:-1 group-title="FreeTV·體育",FOX SPORTS 2
+tvbus://4eNpKnMrN1FRCJekDR8evGA2h6JgVUeGtzpcCtg2TVFUUmgzPU
+#EXTINF:-1 group-title="FreeTV·體育",GINX ESPORTS TV
+tvbus://4LyyhkQaZV8deFcdJpSU3RrBrHRLSG16EdHYknbncgP2CdBAas
+#EXTINF:-1 group-title="FreeTV·體育",J SPORTS 1
+tvbus://3aqYifPNgVtUYp51yqsmv3Vkobg7jG91kockKdzeMcqLktHmfi
+#EXTINF:-1 group-title="FreeTV·體育",J SPORTS 2
+tvbus://3APzHANfQ2norEetdmk3CcQdKgJk4pb2XEQzxMxdv1AkoV3YeA
+#EXTINF:-1 group-title="FreeTV·體育",J SPORTS 3
+tvbus://4qF7fyEY5vePA4srPabKXRQZ5xt7xf8SfndPK1u1ixzx4pzpFs
+#EXTINF:-1 group-title="FreeTV·體育",J SPORTS 4
+tvbus://4raGqo5WLm3fEiz9EnyjgmM3uEFK3kA4PTEcaQv7haQQaeRyXb
+#EXTINF:-1 group-title="FreeTV·體育",MLB NETWORK HD-US
+tvbus://3hWe9iYw5X6dvz34NUPWDsmhexvDZymD1PLQTRyiUER1hMuJVR
+#EXTINF:-1 group-title="FreeTV·體育",MNC SPORT 1
+tvbus://3xAb9QTNkLx9CYwfdwnUkLYiYHVH65XqKgR8U9DSHsCb76RAG2
+#EXTINF:-1 group-title="FreeTV·體育",NBA
+tvbus://426GwAN4KH7ADi2p8bZhGAfzFTzWf7DgahGM2Y6fysSN8Mh1xe
+#EXTINF:-1 group-title="FreeTV·體育",NBA TV
+tvbus://3DJ57nv3hnu41sPX5MLqw6mG9tPSXaoLKm3ZzYkpWsem1x3GXC
+#EXTINF:-1 group-title="FreeTV·體育",NBC SPORTS NETWORK HD-US
+tvbus://4LdsaiGAf2q4FP6iaUS9YGbD3C9Zi5QeopAHZV2CwPvFvo6DWj
+#EXTINF:-1 group-title="FreeTV·體育",NFL NETWORK FHD -US
+tvbus://4MLUyAG7VJkmBR7bSQFNF8ojfd3rC1kbaMviSn9kSn1xrJkmxo
+#EXTINF:-1 group-title="FreeTV·體育",NHL NETWORK HD-US
+tvbus://39xMBvM9FW19udC57kemkqRao1qy8MceVYWfPyZCCvUu9k2bjt
+#EXTINF:-1 group-title="FreeTV·體育",PINKFONG - LEARN & PLAY
+tvbus://4ce5T21gZUQKawjdzXiBbokHNQrzcMWyFTj6Ruaw5inAHbdCom
+#EXTINF:-1 group-title="FreeTV·體育",RTM
+tvbus://3WoHPjFY9xt7Rx4zYwDJCaKR6kjEkgFxHmB8BLB4HyBEFUrU5e
+#EXTINF:-1 group-title="FreeTV·體育",SKY SPORTS ARENA HD
+tvbus://4HuLVHBLjZ6SKrr4vuFb3iXikikgGypyP38T8gqzKKsYhq1V1U
+#EXTINF:-1 group-title="FreeTV·體育",SKY SPORTS CRICKET HD
+tvbus://4tNX68xeozfHMZReWcmqkVF9WLyXVW8qz2YGQqQr7unxhyQYhV
+#EXTINF:-1 group-title="FreeTV·體育",SKY SPORTS GOLF HD
+tvbus://3Lz5wQnXggCFBHb8J7PSokDJJYRfxacPN8VWTqzPR1SjYWt7xk
+#EXTINF:-1 group-title="FreeTV·體育",SKY SPORTS RACING
+tvbus://36XfJwatbxyFv2tbTVwkHaTNoreFbtMyPDP8xF44Nr7roLDZtV
+#EXTINF:-1 group-title="FreeTV·體育",SPO TV2
+tvbus://3b8U44WfdW6V2m7Zzezdh9e7zuXdv83xp81YRx8E66kHYzYJCJ
+#EXTINF:-1 group-title="FreeTV·體育",SPOTV STADIA
+tvbus://31rPwU1gKRUWDcwCC5UhCuArY2nT8HCVWNBKoBrPmTfqVTsiP4
+#EXTINF:-1 group-title="FreeTV·體育",SPOTV1
+tvbus://3y6zTBcYhHSRQpBrQZNtju2ozVjsyVf7waYX7GmqUMZApLrPDz
+#EXTINF:-1 group-title="FreeTV·體育",TRACE URBAN
+tvbus://3vnLL9Dmut3QQVR3hCrrJwRkL1n442iRShn7YNJi4zimJnAA6J
+#EXTINF:-1 group-title="FreeTV·體育",USEESPORTS 1
+tvbus://4SfksRvpoxt9XXD3RUKcxbupzSqQ7v5pgzVpmW7JhUe1QAogaQ
+#EXTINF:-1 group-title="FreeTV·體育",USEESPORTS 2
+tvbus://3wG8xFDj8UaitUzc75D1s1SVGn6vUzgQ1E6QWj7qkat5ckDZKN
+#EXTINF:-1 group-title="FreeTV·體育",WILLOW CRICKET HD USA
+tvbus://3B7ermDyDEDq8rimc92fMiFnqzreUPdMEwSfhuSuk1RoMxgU77
+#EXTINF:-1 group-title="FreeTV·體育",WWE NETWORK HD-US
+tvbus://4jAJsRc4pqZVdkdReAPv54J4nEf88aV3ghfTUVX7cVCq6aTFEa
+#EXTINF:-1 group-title="FreeTV·體育",WWE SUPERSLAM-GB
+tvbus://3nyqGiZ2ehHSP6sRwR2T3DUrd7tBUnCrchHQiCBeDEiz6BqJA6
+#EXTINF:-1 group-title="FreeTV·體育",博斯高球II HD
+tvbus://4k12Eqcnb9h82vY7zPydqgAgekdUUoF4yFPcPNSuqUMC9nk6FV
+
