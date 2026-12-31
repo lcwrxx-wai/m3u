@@ -67,6 +67,161 @@ http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezk
 https://cdn3.indevs.in/stream/live/iqiyi/
 #EXTINF:-1 tvg-id="ASTRO AOD" tvg-name="ASTRO AOD" tvg-logo="" group-title="综合",ASTRO AOD
 https://cdn3.indevs.in/stream/live/aod/
+#EXTM3U
+#EXTINF:-1 tvg-name="RHK 31" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/RHK31.png",RHK 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="RHK 31" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/RHK31.png",RHK 31（備用1）
+http://85.137.240.153/php/go.php?f=tv&c=0LHL3V7jMzgOqUj0U2NkOA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF
+#EXTINF:-1 tvg-name="TVBS-Asia" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBS-Asia.svg",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="台视HD" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86.png",台视HD
+http://91.226.96.110:5555/TTV/index.m3u8
+#EXTINF:-1 tvg-name="台视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",台视新闻
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png",无线新闻台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png",无线新闻台（備用1）
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png",无线新闻台（備用2）
+http://50.7.38.210:8072/inews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="TVB娱乐新闻台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBEntertainment.svg",TVB娱乐新闻台
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="TVB星河" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E6%98%9F%E6%B2%B3.png",TVB星河
+https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-name="TVB星河" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E6%98%9F%E6%B2%B3.png",TVB星河（備用1）
+http://8.134.101.151/gdmzyd.php?id=1005_1
+#EXTINF:-1 tvg-name="TVB星河" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E6%98%9F%E6%B2%B3.png",TVB星河（備用2）
+http://85.137.240.153/php/go.php?f=tv&c=0-0PJ_D0HjNTFk9m3gz3hA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF
+#EXTINF:-1 tvg-name="翡翠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",翡翠台
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="翡翠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",翡翠台（備用1）
+http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="翡翠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",翡翠台（備用2）
+http://50.7.38.210:8072/jade_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="HOY TV" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/HOYTV.png",HOY TV
+https://fast.hidns.vip/163189/hoy
+#EXTINF:-1 tvg-name="HOY TV" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/HOYTV.png",HOY TV（備用1）
+http://85.137.240.153/php/go.php?f=tv&c=P6EVZVyYr2N6-_qriEHU-A&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF
+#EXTINF:-1 tvg-name="HOY资讯" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/HOY%E8%B5%84%E8%AE%AF.png",HOY资讯
+https://fast.hidns.vip/163189/hoy78
+#EXTINF:-1 tvg-name="HOY资讯" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/HOY%E8%B5%84%E8%AE%AF.png",HOY资讯（備用1）
+http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="ViuTV" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ViuTV.png",ViuTV
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1 tvg-name="ViuTV" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ViuTV.png",ViuTV（備用1）
+http://50.7.38.210:8072/viu1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="RTHK32" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/RHK32.png",RTHK32
+https://fast.hidns.vip/163189/rthk32
+#EXTINF:-1 tvg-name="CNA" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/CNA.png",CNA
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
+#EXTINF:-1 tvg-name="三立新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",三立新闻
+https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
+#EXTINF:-1 tvg-name="三立新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",三立新闻（備用1）
+https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
+#EXTINF:-1 tvg-name="三立新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",三立新闻（備用2）
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",中天新闻
+http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",中天新闻（備用1）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",中天新闻（備用2）
+http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="东森新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png",东森新闻
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+#EXTINF:-1 tvg-name="中视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",中视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+#EXTINF:-1 tvg-name="华视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%8D%8E%E8%A7%86.png",华视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
+#EXTINF:-1 tvg-name="华视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%8D%8E%E8%A7%86.png",华视新闻（備用1）
+http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
+#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",民视新闻
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",民视新闻（備用1）
+https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBSNews%E6%96%B0%E9%97%BB%E5%8F%B0.svg",TVBS新闻
+https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBSNews%E6%96%B0%E9%97%BB%E5%8F%B0.svg",TVBS新闻（備用1）
+http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBSNews%E6%96%B0%E9%97%BB%E5%8F%B0.svg",TVBS新闻（備用2）
+http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="人间卫视" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%BA%BA%E9%97%B4%E5%8D%AB%E8%A7%86.png",人间卫视
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 tvg-name="唯心电视" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86.png",唯心电视
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="唯心电视" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86.png",唯心电视（備用1）
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-name="翡翠剧集台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%89%A7%E9%9B%86.png",翡翠剧集台
+https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBJ1" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVBJ1.png",TVBJ1
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png",凤凰中文
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
+#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png",凤凰中文（備用1）
+http://50.7.38.210:8072/phoenixtv_hd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png",凤凰资讯
+http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png",凤凰资讯（備用1）
+http://50.7.38.210:8072/phoenixinfo_hd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png",寰宇新闻
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png",寰宇新闻（備用1）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+#EXTINF:-1 tvg-name="中视经典" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png",中视经典
+http://167.88.62.43:64008/0.ts
+#EXTINF:-1 tvg-name="中视菁采" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87.png",中视菁采
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1 tvg-name="美食星球" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png",美食星球
+http://167.88.62.43:64017/0.ts
+#EXTINF:-1 tvg-name="非凡新闻" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png",非凡新闻
+http://167.88.62.43:64018/0.ts
+#EXTINF:-1 tvg-name="明珠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png",明珠台
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-name="明珠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png",明珠台（備用1）
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="明珠台" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png",明珠台（備用2）
+http://50.7.38.210:8072/pearl_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="TVB千禧经典" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8.png",TVB千禧经典
+https://cdn3.indevs.in/stream/live/tvbc/
+#EXTINF:-1 tvg-name="TVB千禧经典" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8.png",TVB千禧经典（備用1）
+http://50.7.38.210:8072/Tvbclassic/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="TVB华丽翡翠" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/TVB%E5%8D%8E%E4%B8%BD%E7%BF%A1%E7%BF%A0.png",TVB华丽翡翠
+https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 tvg-name="天映电影" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%94%B5%E5%BD%B1.png",天映电影
+https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+#EXTINF:-1 tvg-name="天映经典" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",天映经典
+https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
+#EXTINF:-1 tvg-name="天映经典" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",天映经典（備用1）
+http://50.7.38.210:8072/Celestial2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="美亞電影" group-title="港澳台",美亞電影
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 tvg-name="美亞電影" group-title="港澳台",美亞電影（備用1）
+http://85.137.240.153/php/go.php?f=tv&c=VbZ_HR8aWeITdxYIpQKDBQ&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF
+#EXTINF:-1 tvg-name="美亞電影" group-title="港澳台",美亞電影（備用2）
+http://50.7.38.210:8072/meiyamovie_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="ASTRO AEC" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTROAEC.png",ASTRO AEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-name="ASTRO AEC" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTROAEC.png",ASTRO AEC（備用1）
+http://50.7.38.210:8072/AEC/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="ASTRO AOD" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTROAOD.png",ASTRO AOD
+https://cdn3.indevs.in/stream/live/aod/
+#EXTINF:-1 tvg-name="ASTRO AOD" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTROAOD.png",ASTRO AOD（備用1）
+http://50.7.38.210:8072/Aodhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="ASTRO IQIYI" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTROIQIYI.png",ASTRO IQIYI
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 tvg-name="ASTRO欢喜" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/ASTRO%E6%AC%A2%E5%96%9C.png",ASTRO欢喜
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1 tvg-name="凤凰香港" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png",凤凰香港
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1 tvg-name="凤凰香港" group-title="港澳台" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png",凤凰香港（備用1）
+http://50.7.38.210:8072/hkphoenix_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="纬来电影台" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",纬来电影台
+https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-name="纬来电影台" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",纬来电影台（備用1）
+http://50.7.38.210:8072/videolandmovie/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="靖天电影台" group-title="电影" tvg-logo="https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",靖天电影台
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+#EXTINF:-1 tvg-name="CATCHPLAY电影台" group-title="电影" tvg-logo="https://img.freetv.us.ci/Catchplay%E7%94%B5%E5%BD%B1%E5%8F%B0.svg",CATCHPLAY电影台
+http://167.88.62.43:64003/0.ts
 #EXTINF:-1 tvg-id="HBO HD" tvg-name="HBO HD" tvg-logo="" group-title="哈港台",HBO HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="" group-title="哈港台",HBO Signature
