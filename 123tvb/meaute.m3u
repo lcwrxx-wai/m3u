@@ -51,6 +51,22 @@ http://qingyi.7766.org:7007/1.ts
 http://124.244.129.167:7007/0.ts
 #EXTINF:-1 tvg-id="now爆谷" tvg-name="now爆谷" tvg-logo="" group-title="综合",now爆谷
 http://124.244.129.167:7007/1.ts
+#EXTINF:-1 tvg-id="tvb星河" tvg-name="tvb星河" tvg-logo="" group-title="综合",tvb星河
+http://8.134.101.151/gdmzyd.php?id=1005_1
+#EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="" group-title="综合",翡翠剧集台
+https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="" group-title="综合",TVBJ1
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="TVB千禧经典" tvg-name="TVB千禧经典" tvg-logo="" group-title="综合",TVB千禧经典
+https://cdn3.indevs.in/stream/live/tvbc/
+#EXTINF:-1 tvg-id="TVB华丽翡翠" tvg-name="TVB华丽翡翠" tvg-logo="" group-title="综合",TVB华丽翡翠
+https://cdn3.indevs.in/stream/live/hlt/美亞電影
+#EXTINF:-1 tvg-id="美亞電影" tvg-name="美亞電影" tvg-logo="" group-title="综合",TVB华丽翡翠
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 tvg-id="ASTRO IQIYI" tvg-name="ASTRO IQIYI" tvg-logo="" group-title="综合",ASTRO IQIYI
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 tvg-id="ASTRO AOD" tvg-name="ASTRO AOD" tvg-logo="" group-title="综合",ASTRO AOD
+https://cdn3.indevs.in/stream/live/aod/
 #EXTINF:-1 tvg-id="HBO HD" tvg-name="HBO HD" tvg-logo="" group-title="哈港台",HBO HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="" group-title="哈港台",HBO Signature
